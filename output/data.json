@@ -1,29 +1,37 @@
 {
   "meta": {
-    "dateStr": "2026.12.04",
-    "timeStr": "09:31",
-    "weekday": "周五",
+    "dateStr": "2026.12.05",
+    "timeStr": "11:10",
+    "weekday": "周六",
     "week": 49,
     "totals": {
-      "delta": 8909,
-      "stars": 1108830
+      "delta": 0,
+      "stars": 58556
     },
-    "aiCount": 12,
+    "aiCount": 7,
     "langDist": [
       {
-        "lang": "Python",
+        "lang": "Rust",
         "count": 6
       },
       {
-        "lang": "TypeScript",
-        "count": 4
-      },
-      {
-        "lang": "Shell",
+        "lang": "Swift",
         "count": 2
       },
       {
-        "lang": "C",
+        "lang": "Python",
+        "count": 2
+      },
+      {
+        "lang": "Assembly",
+        "count": 1
+      },
+      {
+        "lang": "TypeScript",
+        "count": 1
+      },
+      {
+        "lang": "JavaScript",
         "count": 1
       },
       {
@@ -31,175 +39,175 @@
         "count": 1
       },
       {
-        "lang": "HTML",
+        "lang": "Go",
         "count": 1
       }
     ],
-    "source": "trending"
+    "source": "search-api"
   },
   "repos": [
     {
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "lang": "Python",
-      "stars": 34490,
-      "todayStars": 1422,
-      "zhDesc": "Claude Code漏洞检测技能包，含85个技能和681种报告模式",
-      "comment": "适合安全研究员和渗透测试人员",
-      "tag": "插件与Skills",
-      "quickstart": "Claude Code漏洞检测技能包，85技能+681模式，一键开启安全测试"
-    },
-    {
-      "fullName": "obra/superpowers",
-      "desc": "An agentic skills framework & software development methodology that works.",
-      "lang": "Shell",
-      "stars": 332277,
-      "todayStars": 904,
-      "zhDesc": "智能体技能框架与软件开发方法论",
-      "comment": "适合构建AI智能体和自动化工具的开发者",
-      "tag": "智能体框架",
-      "quickstart": "智能体技能框架，让AI助手具备专业能力"
-    },
-    {
-      "fullName": "HKUDS/CLI-Anything",
-      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "lang": "Python",
-      "stars": 70563,
-      "todayStars": 585,
-      "zhDesc": "将所有软件转化为智能体可操作的CLI接口",
-      "comment": "适合想为软件添加AI交互能力的开发者",
+      "fullName": "wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "lang": "Rust",
+      "stars": 7901,
+      "todayStars": 0,
+      "zhDesc": "纯Rust重写的Blender，1.2MB轻量级，专为AI代理设计的3D建模引擎",
+      "comment": "适合需要轻量级3D建模的AI代理开发者",
       "tag": "AI/Agent",
-      "quickstart": "CLI-Hub平台，一键将软件转化为智能体可操作接口"
+      "quickstart": "轻量级Blender替代品，支持AI代理，1.2MB超小体积"
     },
     {
-      "fullName": "jingyaogong/minimind",
-      "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "lang": "Python",
-      "stars": 75304,
-      "todayStars": 513,
-      "zhDesc": "两小时训练64M大模型，零基础快速上手",
-      "comment": "适合想低成本训练自己LLM的研究者",
-      "tag": "数据与工具",
-      "quickstart": ""
+      "fullName": "nvdriver/nvdriver",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 6681,
+      "todayStars": 0,
+      "zhDesc": "Rust编写的NVIDIA驱动程序，可能用于优化GPU性能",
+      "comment": "适合需要自定义NVIDIA驱动的开发者",
+      "tag": "DevOps工具",
+      "quickstart": "Rust实现的NVIDIA驱动，提升GPU性能与兼容性"
     },
     {
-      "fullName": "cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
+      "fullName": "alesha-pro/llm.asm",
+      "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "lang": "Assembly",
+      "stars": 5858,
+      "todayStars": 0,
+      "zhDesc": "纯汇编实现的AI操作系统，在RTX 3090上运行Qwen4-35B-A3B模型",
+      "comment": "适合硬件极客和底层AI系统开发者",
+      "tag": "硬件与机器人",
+      "quickstart": "纯汇编AI OS，RTX 3090上运行大模型，无需操作系统"
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
       "lang": "TypeScript",
-      "stars": 21380,
-      "todayStars": 290,
-      "zhDesc": "Cursor编辑器插件规范及官方插件集合",
-      "comment": "Cursor开发者的必备插件资源",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "firecrawl/firecrawl",
-      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "lang": "TypeScript",
-      "stars": 216275,
-      "todayStars": 966,
-      "zhDesc": "智能体知识基础设施，连接网络与海量知识库",
-      "comment": "适合需要增强AI网络搜索能力的开发者",
+      "stars": 5483,
+      "todayStars": 0,
+      "zhDesc": "AI游戏开发平台，支持Unity和Unreal，集成20+AI编码助手",
+      "comment": "适合想快速开发AI游戏的独立开发者",
       "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "nginx/nginx",
-      "desc": "The official NGINX Open Source repository.",
-      "lang": "C",
-      "stars": 34358,
-      "todayStars": 119,
-      "zhDesc": "官方NGINX开源仓库，高性能Web服务器",
-      "comment": "适合需要高性能Web服务的运维人员",
-      "tag": "后端服务",
-      "quickstart": ""
-    },
-    {
-      "fullName": "openvinotoolkit/openvino",
-      "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "lang": "C++",
-      "stars": 13750,
-      "todayStars": 126,
-      "zhDesc": "开源AI推理优化部署工具包",
-      "comment": "适合AI模型部署优化的工程师",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "cathrynlavery/diagram-design",
-      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "lang": "HTML",
-      "stars": 78594,
-      "todayStars": 759,
-      "zhDesc": "54种AI编程助手专用图表设计，HTML+SVG实现",
-      "comment": "AI开发者的可视化工具",
-      "tag": "前端开发",
-      "quickstart": ""
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "lang": "Python",
-      "stars": 80242,
-      "todayStars": 689,
-      "zhDesc": "AI社交搜索技能，跨15+平台研究任何话题",
-      "comment": "适合需要全网信息搜集的研究者",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "google-labs-code/stitch-skills",
-      "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "lang": "TypeScript",
-      "stars": 16143,
-      "todayStars": 490,
-      "zhDesc": "兼容多款AI编码助手的技能库",
-      "comment": "AI开发者的技能扩展工具",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "mjmirza/app-store-compliance",
-      "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "lang": "Shell",
-      "stars": 10971,
-      "todayStars": 402,
-      "zhDesc": "应用商店合规指南，128种拒绝模式及修复方案",
-      "comment": "适合移动应用开发者的合规助手",
+      "fullName": "Reukix/Reloc",
+      "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "lang": "Swift",
+      "stars": 4849,
+      "todayStars": 0,
+      "zhDesc": "iOS配件级位置模拟器，支持iAP2、MFi-v3和NMEA协议",
+      "comment": "适合iOS应用测试和位置服务开发者",
       "tag": "移动开发",
       "quickstart": ""
     },
     {
-      "fullName": "Tracer-Cloud/opensre",
-      "desc": "The open-source agent for CI/CD reliability.",
+      "fullName": "gary23w/f-ck_data_brokers",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "lang": "Python",
-      "stars": 18036,
-      "todayStars": 365,
-      "zhDesc": "开源CI/CD可靠性智能体",
-      "comment": "DevOps团队的自动化运维助手",
+      "stars": 4576,
+      "todayStars": 0,
+      "zhDesc": "自动向数据经纪商发送退订和删除请求的Python脚本",
+      "comment": "适合重视隐私的用户和开发者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "lang": "JavaScript",
+      "stars": 4287,
+      "todayStars": 0,
+      "zhDesc": "前Cursor工程师开发的技能，将提示转为可验证的生产级代码",
+      "comment": "适合想提升代码质量的JavaScript开发者",
+      "tag": "编码助手",
+      "quickstart": ""
+    },
+    {
+      "fullName": "mxhm11cr/WSM",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "lang": "C++",
+      "stars": 3253,
+      "todayStars": 0,
+      "zhDesc": "在Windows桌面运行macOS应用，带后台运行和集成窗口",
+      "comment": ":适合需要在Windows上运行macOS的开发者",
       "tag": "DevOps工具",
       "quickstart": ""
     },
     {
-      "fullName": "toeverything/AFFiNE",
-      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "lang": "TypeScript",
-      "stars": 82161,
-      "todayStars": 446,
-      "zhDesc": "隐私优先的新一代知识库，整合规划与创作",
-      "comment": "Notion和Miro的替代选择",
+      "fullName": "baidu/Unlimited-SVG",
+      "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "lang": "Python",
+      "stars": 2843,
+      "todayStars": 0,
+      "zhDesc": "将视觉世界投影为SVG的Python工具，支持无限SVG创作",
+      "comment": "适合需要高质量SVG转换的设计师和开发者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Nwflower/Reims-Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "lang": "Go",
+      "stars": 2333,
+      "todayStars": 0,
+      "zhDesc": "Windows平台上的GPU加速macOS虚拟机启动器",
+      "comment": "适合需要在Windows上运行macOS的开发者",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "desc": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+      "lang": "Rust",
+      "stars": 2246,
+      "todayStars": 0,
+      "zhDesc": "Windows原生YouTube客户端，内置SponsorBlock、DeArrow和返回差评功能",
+      "comment": "适合Windows用户的高级YouTube客户端",
       "tag": "前端开发",
       "quickstart": ""
     },
     {
-      "fullName": "XiaoYouChR/Ghost-Downloader-3",
-      "desc": "The only downloader you need. 下载器的集大成者。",
-      "lang": "Python",
-      "stars": 24286,
-      "todayStars": 833,
-      "zhDesc": "全能下载工具，支持多种平台资源",
-      "comment": "适合需要下载各类资源的用户",
+      "fullName": "os6/nospeaker",
+      "desc": "make your macbook's trackpad talk using its haptic motor",
+      "lang": "Swift",
+      "stars": 2215,
+      "todayStars": 0,
+      "zhDesc": "利用MacBook触控板马达实现语音播报功能",
+      "comment": "适合想为MacBook添加语音反馈的开发者",
+      "tag": "移动开发",
+      "quickstart": ""
+    },
+    {
+      "fullName": "lobomfz/VIctory-xmem",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 2105,
+      "todayStars": 0,
+      "zhDesc": "Rust编写的内存优化工具，可能用于提升系统性能",
+      "comment": "适合系统性能优化和内存管理开发者",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "lang": "Rust",
+      "stars": 1973,
+      "todayStars": 0,
+      "zhDesc": "AI原生屏幕录制器，录制屏幕并语音解说，支持AI代理访问",
+      "comment": "适合需要AI辅助的教程制作者",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "lang": "Rust",
+      "stars": 1953,
+      "todayStars": 0,
+      "zhDesc": "跨平台媒体下载器和库，带浏览器扩展和AI助手MCP服务器",
+      "comment": "适合需要本地媒体管理的AI用户",
       "tag": "数据与工具",
       "quickstart": ""
     }
