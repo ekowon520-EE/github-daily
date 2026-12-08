@@ -1,127 +1,117 @@
 {
   "meta": {
-    "dateStr": "2026.12.07",
-    "timeStr": "01:49",
-    "weekday": "周一",
-    "week": 49,
+    "dateStr": "2026.12.08",
+    "timeStr": "19:18",
+    "weekday": "周二",
+    "week": 50,
     "totals": {
-      "delta": 10528,
-      "stars": 773587
+      "delta": 6025,
+      "stars": 711971
     },
-    "aiCount": 12,
+    "aiCount": 9,
     "langDist": [
       {
-        "lang": "Python",
-        "count": 9
-      },
-      {
-        "lang": "TypeScript",
+        "lang": "Go",
         "count": 4
       },
       {
-        "lang": "C++",
+        "lang": "Python",
+        "count": 4
+      },
+      {
+        "lang": "TypeScript",
+        "count": 3
+      },
+      {
+        "lang": "JavaScript",
         "count": 2
+      },
+      {
+        "lang": "Java",
+        "count": 1
+      },
+      {
+        "lang": "Rust",
+        "count": 1
       }
     ],
     "source": "trending"
   },
   "repos": [
     {
-      "fullName": "Niko1221/Strata",
-      "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "lang": "C++",
-      "stars": 53301,
-      "todayStars": 1171,
-      "zhDesc": "一键安装的AI模型推理引擎，支持所有主流硬件平台",
-      "comment": "适合想在普通电脑运行大模型的开发者",
-      "tag": "数据与工具",
-      "quickstart": "跨平台AI模型推理引擎，一键安装支持所有硬件"
-    },
-    {
-      "fullName": "bitcoin/bitcoin",
-      "desc": "Bitcoin Core integration/staging tree",
-      "lang": "C++",
-      "stars": 91571,
-      "todayStars": 276,
-      "zhDesc": "比特币核心代码库，集成与预发布版本",
-      "comment": "适合区块链开发者和加密货币研究者",
-      "tag": "数据与工具",
-      "quickstart": "比特币核心代码库，区块链开发必备"
-    },
-    {
-      "fullName": "andrewyng/openworker",
-      "desc": "",
-      "lang": "Python",
-      "stars": 21231,
-      "todayStars": 498,
-      "zhDesc": "开源AI工作流自动化工具",
-      "comment": "适合需要自动化AI工作流的开发者",
-      "tag": "AI/Agent",
-      "quickstart": "开源AI工作流自动化平台，简化AI任务编排"
-    },
-    {
-      "fullName": "jundot/omlx",
-      "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "lang": "Python",
-      "stars": 24677,
-      "todayStars": 307,
-      "zhDesc": "苹果芯片上的LLM推理服务器，支持连续批处理和SSD缓存",
-      "comment": "适合在Mac上部署大语言模型的研究者",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Infisical/infisical",
-      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "lang": "TypeScript",
-      "stars": 32429,
-      "todayStars": 702,
-      "zhDesc": "开源平台，用于保护密钥、证书、访问权限和AI代理",
-      "comment": "适合需要安全管理的开发团队",
-      "tag": "DevOps工具",
-      "quickstart": ""
-    },
-    {
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "desc": "Chrome DevTools for coding agents",
       "lang": "TypeScript",
-      "stars": 61260,
-      "todayStars": 405,
-      "zhDesc": "专为编码代理设计的Chrome开发者工具",
-      "comment": "适合AI编码工具开发者",
-      "tag": "编码助手",
-      "quickstart": ""
+      "stars": 61972,
+      "todayStars": 400,
+      "zhDesc": "Chrome开发者工具，专为智能编码代理设计",
+      "comment": "适合需要与Chrome交互的AI编码助手开发者",
+      "tag": "AI/Agent",
+      "quickstart": "Chrome DevTools工具包，让AI代理能操作浏览器"
     },
     {
-      "fullName": "debpalash/VoiceStudio",
-      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "lang": "Python",
-      "stars": 124196,
-      "todayStars": 736,
-      "zhDesc": "开源本地语音处理工具，支持646种语言的克隆与设计",
-      "comment": "适合需要语音处理的开发者和内容创作者",
-      "tag": "AI/Agent",
-      "quickstart": ""
+      "fullName": "helm/helm",
+      "desc": "The Kubernetes Package Manager",
+      "lang": "Go",
+      "stars": 30642,
+      "todayStars": 17,
+      "zhDesc": "Kubernetes包管理器，简化应用部署",
+      "comment": "Kubernetes运维必备工具，简化集群管理",
+      "tag": "DevOps工具",
+      "quickstart": "Kubernetes包管理器，一条命令部署应用到集群"
     },
     {
       "fullName": "RinDig/icm-architect",
       "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "lang": "Python",
-      "stars": 6974,
-      "todayStars": 2810,
-      "zhDesc": "代理技能：将任何流程、想法或问题设计为ICM工作空间",
-      "comment": "适合需要结构化代理架构的开发者",
+      "stars": 9543,
+      "todayStars": 1704,
+      "zhDesc": "智能体技能工具，将任何流程设计为ICM工作空间架构",
+      "comment": "适合需要结构化知识管理的AI代理开发者",
       "tag": "智能体框架",
+      "quickstart": "AI代理架构设计工具，文件夹即架构"
+    },
+    {
+      "fullName": "ruvnet/ruflo",
+      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "lang": "TypeScript",
+      "stars": 83171,
+      "todayStars": 135,
+      "zhDesc": "智能体控制平台，部署多智能体群体和自主工作流",
+      "comment": "适合构建复杂AI系统的开发者",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "unslothai/unsloth",
-      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "fullName": "prettier/prettier",
+      "desc": "Prettier is an opinionated code formatter.",
+      "lang": "JavaScript",
+      "stars": 52527,
+      "todayStars": 17,
+      "zhDesc": "代码格式化工具，统一代码风格",
+      "comment": "前端开发必备，自动美化代码",
+      "tag": "前端开发",
+      "quickstart": ""
+    },
+    {
+      "fullName": "fluxcd/flux2",
+      "desc": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "lang": "Go",
+      "stars": 8596,
+      "todayStars": 5,
+      "zhDesc": "Kubernetes持续交付解决方案，基于GitOps",
+      "comment": "DevOps团队实现自动化部署的理想选择",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "desc": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
       "lang": "Python",
-      "stars": 81552,
-      "todayStars": 476,
-      "zhDesc": "本地界面运行和训练LLM及扩散模型，支持多种格式",
-      "comment": "适合本地AI模型训练的研究者",
+      "stars": 82122,
+      "todayStars": 219,
+      "zhDesc": "AI工程学习资源，从零开始构建和部署",
+      "comment": "AI入门者系统学习工程化的最佳路径",
       "tag": "数据与工具",
       "quickstart": ""
     },
@@ -129,66 +119,88 @@
       "fullName": "thesysdev/openui",
       "desc": "The Open Standard for Generative UI",
       "lang": "TypeScript",
-      "stars": 19007,
-      "todayStars": 1055,
-      "zhDesc": "生成式UI开放标准",
-      "comment": "适合UI开发者和AI应用设计师",
+      "stars": 21140,
+      "todayStars": 1182,
+      "zhDesc": "生成式UI开放标准，自动创建用户界面",
+      "comment": "适合想快速构建UI的开发者",
       "tag": "前端开发",
       "quickstart": ""
     },
     {
-      "fullName": "ArnasDon/wacrm",
-      "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "lang": "TypeScript",
-      "stars": 3499,
-      "todayStars": 357,
-      "zhDesc": "WhatsApp自托管CRM模板，共享收件箱和销售流程",
-      "comment": "适合WhatsApp营销团队和企业",
+      "fullName": "elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "lang": "Java",
+      "stars": 78998,
+      "todayStars": 40,
+      "zhDesc": "开源分布式搜索引擎，提供强大的搜索功能",
+      "comment": "数据检索与分析领域的首选工具",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "nodejs/node",
+      "desc": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "lang": "JavaScript",
+      "stars": 123671,
+      "todayStars": 79,
+      "zhDesc": "JavaScript运行时环境，构建服务器端应用",
+      "comment": "全栈开发者必备的JavaScript运行环境",
       "tag": "后端服务",
+      "quickstart": ""
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "lang": "Rust",
+      "stars": 12356,
+      "todayStars": 1026,
+      "zhDesc": "开源推理引擎，跨GPU、内存和SSD分布式运行模型",
+      "comment": "普通设备也能运行大模型的解决方案",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
       "fullName": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "stars": 7617,
-      "todayStars": 73,
-      "zhDesc": "红队自动化黑客代理工具",
-      "comment": "适合网络安全测试专家",
+      "stars": 8881,
+      "todayStars": 713,
+      "zhDesc": "红队自动化黑客代理，自主执行渗透测试",
+      "comment": "安全研究人员自动化渗透测试工具",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "stars": 82341,
+      "todayStars": 464,
+      "zhDesc": "本地界面运行和训练大模型，支持多种框架",
+      "comment": "本地运行大模型的轻量级解决方案",
       "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "Alishahryar1/free-claude-code",
-      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "lang": "Python",
-      "stars": 77732,
-      "todayStars": 809,
-      "zhDesc": "免费使用Claude Code等多种AI编码工具，支持多平台",
-      "comment": "适合想免费使用AI编码工具的开发者",
-      "tag": "编码助手",
+      "fullName": "rancher/rancher",
+      "desc": "Complete container management platform",
+      "lang": "Go",
+      "stars": 26128,
+      "todayStars": 2,
+      "zhDesc": "完整容器管理平台，简化Kubernetes操作",
+      "comment": "企业级容器编排管理工具",
+      "tag": "DevOps工具",
       "quickstart": ""
     },
     {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "lang": "Python",
-      "stars": 159821,
-      "todayStars": 610,
-      "zhDesc": "跨平台专业UI/UX设计智能AI技能",
-      "comment": "适合UI/UX设计师和开发者",
-      "tag": "前端开发",
-      "quickstart": ""
-    },
-    {
-      "fullName": "ethanplusai/sellbird",
-      "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "lang": "Python",
-      "stars": 8720,
-      "todayStars": 243,
-      "zhDesc": "开源外联平台，基于Claude或ChatGPT计划运行",
-      "comment": "适合销售团队和营销人员",
-      "tag": "AI/Agent",
+      "fullName": "goharbor/harbor",
+      "desc": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "lang": "Go",
+      "stars": 29883,
+      "todayStars": 22,
+      "zhDesc": "CNCF毕业项目，安全容器镜像仓库，支持访问控制",
+      "comment": "企业级容器镜像安全管理的首选",
+      "tag": "DevOps工具",
       "quickstart": ""
     }
   ]
