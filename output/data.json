@@ -1,33 +1,29 @@
 {
   "meta": {
-    "dateStr": "2026.12.10",
-    "timeStr": "09:25",
-    "weekday": "周四",
+    "dateStr": "2026.12.11",
+    "timeStr": "02:33",
+    "weekday": "周五",
     "week": 50,
     "totals": {
-      "delta": 7527,
-      "stars": 721082
+      "delta": 11210,
+      "stars": 843502
     },
-    "aiCount": 13,
+    "aiCount": 14,
     "langDist": [
       {
         "lang": "Python",
-        "count": 8
+        "count": 7
       },
       {
         "lang": "TypeScript",
-        "count": 2
+        "count": 3
       },
       {
         "lang": "Rust",
-        "count": 1
+        "count": 2
       },
       {
         "lang": "JavaScript",
-        "count": 1
-      },
-      {
-        "lang": "Go",
         "count": 1
       },
       {
@@ -43,168 +39,168 @@
   },
   "repos": [
     {
+      "fullName": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats. Open-source platform connecting LLMs, Dify, n8n and knowledge bases to Slack, Discord, Telegram, WeChat, QQ and Lark. 让 AI 在对话里干活，开源多平台 AI 机器人。",
+      "lang": "Python",
+      "stars": 21506,
+      "todayStars": 845,
+      "zhDesc": "开源多平台AI助手，连接LLMs与知识库，支持Slack、Discord等多种聊天平台",
+      "comment": "适合想为团队打造统一AI聊天入口的开发者",
+      "tag": "AI/Agent",
+      "quickstart": "开源多平台AI助手，连接LLMs与知识库，一键部署到聊天平台"
+    },
+    {
       "fullName": "magnitudedev/magnitude",
       "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "lang": "Rust",
-      "stars": 14853,
-      "todayStars": 1598,
-      "zhDesc": "开源推理引擎，智能分配模型资源至GPU、内存和SSD，让普通电脑也能运行大模型",
-      "comment": "适合想提升本地大模型运行效率的开发者",
-      "tag": "数据与工具",
-      "quickstart": "分布式推理引擎，让普通电脑也能高效运行大模型"
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "stars": 9973,
-      "todayStars": 601,
-      "zhDesc": "红队自动化黑客代理，可自主执行渗透测试任务",
-      "comment": "适合安全研究人员和渗透测试专家",
+      "stars": 16107,
+      "todayStars": 1750,
+      "zhDesc": "开源推理引擎，智能分配模型到GPU、内存和SSD，让普通电脑也能运行AI模型",
+      "comment": "适合想在家用电脑运行大模型的开发者",
       "tag": "AI/Agent",
-      "quickstart": "红队自动化黑客工具，自主执行渗透测试任务"
-    },
-    {
-      "fullName": "unslothai/unsloth",
-      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "lang": "Python",
-      "stars": 82883,
-      "todayStars": 344,
-      "zhDesc": "本地UI工具，支持多种模型运行与训练，包括最新的大语言模型和扩散模型",
-      "comment": "适合想本地化训练大模型的研究者",
-      "tag": "AI/Agent",
-      "quickstart": "本地大模型训练UI，支持多种前沿模型一键部署"
-    },
-    {
-      "fullName": "hindsightai/hindsight",
-      "desc": "Hindsight: Agent Memory That Learns",
-      "lang": "Python",
-      "stars": 68376,
-      "todayStars": 1573,
-      "zhDesc": "智能代理记忆系统，能够学习和优化决策过程",
-      "comment": "适合AI代理系统开发者",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "ruvnet/ruflo",
-      "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "lang": "TypeScript",
-      "stars": 83813,
-      "todayStars": 465,
-      "zhDesc": "多代理协调系统，支持自主工作流和对话式AI构建",
-      "comment": "适合构建复杂AI系统的开发者",
-      "tag": "智能体框架",
-      "quickstart": ""
+      "quickstart": "开源推理引擎，智能分配资源，让普通电脑也能运行大模型"
     },
     {
       "fullName": "mksglu/context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "lang": "JavaScript",
-      "stars": 35407,
-      "todayStars": 114,
-      "zhDesc": "本地插件，减少编码代理上下文负载，提升处理效率",
-      "comment": "优化AI编码助手性能的开发者必备",
+      "stars": 35769,
+      "todayStars": 438,
+      "zhDesc": "本地插件隔离工具输出，减少上下文负担，提升AI编码效率",
+      "comment": "适合想让AI编码助手更专注的开发者",
       "tag": "编码助手",
-      "quickstart": ""
+      "quickstart": "本地插件隔离工具输出，减少上下文负担，提升AI编码效率"
     },
     {
-      "fullName": "PurpleDoubleD/locally-uncensored",
-      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "lang": "TypeScript",
-      "stars": 6357,
-      "todayStars": 504,
-      "zhDesc": "桌面端全功能本地AI工作室，集成聊天、图像视频生成和编码",
-      "comment": "适合追求隐私的AI应用开发者",
+      "fullName": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "lang": "Python",
+      "stars": 1302,
+      "todayStars": 4,
+      "zhDesc": "Salesforce精选的AI代理技能集合，专为构建应用优化，兼容各类AI工具",
+      "comment": "适合Salesforce开发者扩展AI应用能力",
       "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "langbot-app/LangBot",
-      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "fullName": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
       "lang": "Python",
-      "stars": 20638,
-      "todayStars": 265,
-      "zhDesc": "生产级多平台智能机器人开发平台，支持主流通讯软件",
-      "comment": "企业级多平台机器人解决方案",
+      "stars": 270087,
+      "todayStars": 376,
+      "zhDesc": "可成长型AI代理，随用户需求不断进化，提供个性化智能服务",
+      "comment": "适合需要长期AI协作的个人或团队",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "stars": 69533,
+      "todayStars": 2236,
+      "zhDesc": "AI代理记忆系统，能够学习并记住交互历史，提供更连贯的智能服务",
+      "comment": "适合需要长期记忆的AI应用场景",
       "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "ethanplusai/sellbird",
-      "desc": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "lang": "Python",
-      "stars": 9820,
-      "todayStars": 264,
-      "zhDesc": "开源外展平台，自动查找客户、验证邮箱并发送个性化邮件",
-      "comment": "适合销售和市场团队自动化客户开发",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "rancher/rancher",
-      "desc": "Complete container management platform",
-      "lang": "Go",
-      "stars": 26376,
-      "todayStars": 169,
-      "zhDesc": "企业级容器管理平台，简化Kubernetes部署和管理",
-      "comment": "适合需要简化容器运维的团队",
-      "tag": "DevOps工具",
       "quickstart": ""
     },
     {
       "fullName": "XiaomingX/ai-money-maker-handbook",
       "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "lang": "CSS",
-      "stars": 9735,
-      "todayStars": 232,
-      "zhDesc": "AI副业赚钱指南，收集多种利用AI创收的方法",
-      "comment": "适合想通过AI增加收入的个人",
+      "stars": 10821,
+      "todayStars": 1193,
+      "zhDesc": "AI副业赚钱指南，教你利用AI技能开展副业项目，增加额外收入",
+      "comment": "适合想用AI技能创收的个人",
       "tag": "开源好奇货",
+      "quickstart": ""
+    },
+    {
+      "fullName": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "lang": "Rust",
+      "stars": 4353,
+      "todayStars": 918,
+      "zhDesc": "GPU加速的Rust开源UI框架，结合即时与保留模式，提升界面渲染性能",
+      "comment": "适合追求高性能UI的Rust开发者",
+      "tag": "前端开发",
+      "quickstart": ""
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "lang": "TypeScript",
+      "stars": 92157,
+      "todayStars": 357,
+      "zhDesc": "开源全球实时情报面板，提供地缘政治、冲突、航运、市场和国家风险信息",
+      "comment": "适合需要全球实时情报的分析师",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "lang": "TypeScript",
+      "stars": 2906,
+      "todayStars": 200,
+      "zhDesc": "MiniMax Code：在成本和注意力限制下提供智能编程解决方案",
+      "comment": "适合需要高性价比AI编码工具的开发者",
+      "tag": "编码助手",
       "quickstart": ""
     },
     {
       "fullName": "elastic/elasticsearch",
       "desc": "Free and Open Source, Distributed, RESTful Search Engine",
       "lang": "Java",
-      "stars": 79231,
-      "todayStars": 202,
-      "zhDesc": "开源分布式搜索引擎，提供强大的全文检索能力",
-      "comment": "企业级搜索解决方案首选",
+      "stars": 79381,
+      "todayStars": 233,
+      "zhDesc": "免费开源分布式RESTful搜索引擎，提供强大的全文检索能力",
+      "comment": "适合需要高效搜索解决方案的企业",
+      "tag": "后端服务",
+      "quickstart": ""
+    },
+    {
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "lang": "TypeScript",
+      "stars": 7095,
+      "todayStars": 1094,
+      "zhDesc": "一站式本地AI工作室，集成聊天、图像视频生成和编码助手，无需云端部署",
+      "comment": "适合想要完全本地化AI体验的用户",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars": 10513,
+      "todayStars": 910,
+      "zhDesc": "自动化红队黑客代理，可自主执行渗透测试和安全评估任务",
+      "comment": "适合安全研究人员进行自动化渗透测试",
       "tag": "数据与工具",
       "quickstart": ""
     },
     {
-      "fullName": "RinDig/icm-architect",
-      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "fullName": "Graphify-Labs/graphify",
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "lang": "Python",
-      "stars": 10591,
-      "todayStars": 716,
-      "zhDesc": "代理技能工具，将想法和问题转化为结构化工作区",
-      "comment": "优化AI代理工作流程的设计师",
-      "tag": "智能体框架",
+      "stars": 159457,
+      "todayStars": 464,
+      "zhDesc": "将代码库转化为可查询知识图谱，支持本地AST解析，提升代码理解效率",
+      "comment": "适合需要深度理解代码库的开发者",
+      "tag": "编码助手",
       "quickstart": ""
     },
     {
       "fullName": "jamiepine/voicebox",
       "desc": "The open-source AI voice studio. Clone, dictate, create.",
       "lang": "Python",
-      "stars": 62407,
-      "todayStars": 276,
-      "zhDesc": "开源AI语音工作室，支持语音克隆和创作",
-      "comment": "语音AI开发者和内容创作者",
+      "stars": 62515,
+      "todayStars": 192,
+      "zhDesc": "开源AI语音工作室，支持语音克隆、听写和创作功能",
+      "comment": "适合语音应用开发者和内容创作者",
       "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "microsoft/markitdown",
-      "desc": "Python tool for converting files and office documents to Markdown.",
-      "lang": "Python",
-      "stars": 200622,
-      "todayStars": 204,
-      "zhDesc": "微软开发的文档转Markdown工具，支持多种格式",
-      "comment": "适合需要批量处理文档的开发者",
-      "tag": "数据与工具",
       "quickstart": ""
     }
   ]
