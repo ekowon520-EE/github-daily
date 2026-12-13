@@ -1,18 +1,18 @@
 {
   "meta": {
-    "dateStr": "2026.12.13",
-    "timeStr": "02:33",
-    "weekday": "周日",
+    "dateStr": "2026.12.14",
+    "timeStr": "02:00",
+    "weekday": "周一",
     "week": 50,
     "totals": {
-      "delta": 11232,
-      "stars": 906166
+      "delta": 8975,
+      "stars": 1126206
     },
     "aiCount": 14,
     "langDist": [
       {
         "lang": "Python",
-        "count": 5
+        "count": 7
       },
       {
         "lang": "JavaScript",
@@ -23,15 +23,11 @@
         "count": 3
       },
       {
-        "lang": "Go",
-        "count": 2
-      },
-      {
         "lang": "Rust",
         "count": 1
       },
       {
-        "lang": "Lua",
+        "lang": "Go",
         "count": 1
       }
     ],
@@ -42,164 +38,164 @@
       "fullName": "mksglu/context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "lang": "JavaScript",
-      "stars": 37699,
-      "todayStars": 1273,
-      "zhDesc": "本地插件，隔离工具输出，减少上下文窗口99%字节，支持Claude Code等AI编码助手",
-      "comment": "适合想优化AI助手上下文窗口的开发者",
+      "stars": 38728,
+      "todayStars": 1067,
+      "zhDesc": "本地插件隔离工具输出，减少AI编码代理上下文占用99%，支持多种AI工具",
+      "comment": "适合需要优化AI编码代理上下文窗口的开发者",
       "tag": "插件与Skills",
-      "quickstart": "隔离工具输出的本地插件，减少上下文99%字节，支持多种AI编码助手"
+      "quickstart": "隔离工具输出的本地插件，大幅减少上下文占用，一键安装即用"
     },
     {
-      "fullName": "zed-industries/gpui",
-      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "lang": "Rust",
-      "stars": 5852,
-      "todayStars": 648,
-      "zhDesc": "GPU加速的Rust UI框架，结合即时模式和保留模式，高性能界面开发",
-      "comment": "适合追求高性能UI的Rust开发者",
-      "tag": "前端开发",
-      "quickstart": "GPU加速的Rust UI框架，结合即时与保留模式，高性能界面开发"
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "lang": "Python",
-      "stars": 23762,
-      "todayStars": 926,
-      "zhDesc": "AI对话助手，支持多平台集成，工作流编排与知识库管理",
-      "comment": "适合需要AI助手集成到多平台聊天工具的用户",
-      "tag": "AI/Agent",
-      "quickstart": "多平台AI对话助手，支持工作流编排与知识库管理"
-    },
-    {
-      "fullName": "BaaRai/ARTEX",
-      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "lang": "Go",
-      "stars": 38885,
-      "todayStars": 1068,
-      "zhDesc": "AI自主渗透测试系统，自托管，模型无关，提供证据支持的结果",
-      "comment": "适合安全研究人员和渗透测试团队",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "desc": "",
-      "lang": "Lua",
-      "stars": 2171,
-      "todayStars": 108,
-      "zhDesc": "游戏《流放之路2》的装备构建工具，帮助玩家优化装备搭配",
-      "comment": "适合《流放之路2》玩家优化装备搭配",
-      "tag": "数据与工具",
-      "quickstart": ""
+      "fullName": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "lang": "JavaScript",
+      "stars": 211623,
+      "todayStars": 1323,
+      "zhDesc": "AI代理优化工具，模拟懒散高级开发思维，减少不必要代码生成",
+      "comment": "适合追求代码简洁高效的开发者",
+      "tag": "编码助手",
+      "quickstart": "让AI像懒散高级开发者一样思考，自动生成更简洁代码"
     },
     {
       "fullName": "cloudflare/security-audit-skill",
       "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "lang": "JavaScript",
-      "stars": 86095,
-      "todayStars": 1418,
-      "zhDesc": "多阶段安全审计技能，提供机器可读的独立验证结果",
-      "comment": "适合需要自动化安全审计的开发者",
-      "tag": "DevOps工具",
+      "stars": 86836,
+      "todayStars": 835,
+      "zhDesc": "AI安全审计技能，多阶段检测并提供机器可读的安全问题报告",
+      "comment": "适合需要自动化安全审计的开发团队",
+      "tag": "AI/Agent",
+      "quickstart": "AI驱动的多阶段安全审计工具，自动生成可读的安全报告"
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "lang": "TypeScript",
+      "stars": 11406,
+      "todayStars": 1651,
+      "zhDesc": "跨平台成人内容聚合客户端，支持多类型资源搜索、播放与隐私保护",
+      "comment": "适合需要一站式成人内容体验的用户",
+      "tag": "开源好奇货",
       "quickstart": ""
     },
     {
       "fullName": "koala73/worldmonitor",
       "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "lang": "TypeScript",
-      "stars": 93391,
-      "todayStars": 608,
-      "zhDesc": "开源实时全球情报仪表板，提供地缘政治、冲突、市场等实时信息",
-      "comment": "适合需要全球实时情报的分析师",
+      "stars": 93986,
+      "todayStars": 606,
+      "zhDesc": "开源全球情报仪表板，实时提供地缘政治、市场风险等关键信息",
+      "comment": "适合需要全球情报分析的研究人员",
       "tag": "数据与工具",
       "quickstart": ""
     },
     {
-      "fullName": "CopilotKit/OpenBot",
-      "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "fullName": "KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "lang": "TypeScript",
-      "stars": 15429,
-      "todayStars": 223,
-      "zhDesc": "开源自托管AI机器人替代方案，生产就绪，可定制，兼容各种模型和工具",
-      "comment": "适合需要自托管AI机器人的开发团队",
-      "tag": "AI/Agent",
+      "stars": 53250,
+      "todayStars": 78,
+      "zhDesc": "AI渗透测试工具，分析源代码识别漏洞并执行真实攻击验证",
+      "comment": "适合需要提前发现Web应用安全漏洞的开发者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "AlexsJones/llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars": 40093,
+      "todayStars": 193,
+      "zhDesc": "一键检测硬件兼容的AI模型，支持数百种模型和提供商",
+      "comment": "适合需要优化AI模型运行效率的开发者",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
       "fullName": "NousResearch/hermes-agent",
       "desc": "The agent that grows with you",
       "lang": "Python",
-      "stars": 271000,
-      "todayStars": 336,
-      "zhDesc": "与用户共同成长的AI代理系统，持续学习和适应",
-      "comment": "适合需要长期协作的AI代理应用",
+      "stars": 271526,
+      "todayStars": 579,
+      "zhDesc": "智能成长型AI代理框架，随使用不断优化能力",
+      "comment": "适合需要长期进化的AI应用开发者",
       "tag": "智能体框架",
       "quickstart": ""
     },
     {
-      "fullName": "DietrichGebert/ponytail",
-      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "lang": "JavaScript",
-      "stars": 210307,
-      "todayStars": 1110,
-      "zhDesc": "让AI代理像最懒的高级开发者一样思考，减少代码编写量",
-      "comment": "适合追求高效代码生成的开发者",
-      "tag": "编码助手",
-      "quickstart": ""
-    },
-    {
-      "fullName": "weave-os/router",
-      "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "lang": "Go",
-      "stars": 6218,
-      "todayStars": 293,
-      "zhDesc": "代理系统模型路由器，50毫秒内将提示路由到合适模型，降低40-70%成本",
-      "comment": "适合需要优化AI模型成本的企业",
-      "tag": "后端服务",
-      "quickstart": ""
-    },
-    {
-      "fullName": "twobirdsfly/Hentai-Park",
-      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "lang": "TypeScript",
-      "stars": 9623,
-      "todayStars": 1638,
-      "zhDesc": "跨平台成人内容聚合客户端，支持多种资源类型和隐私保护",
-      "comment": "适合成人内容消费者",
-      "tag": "开源好奇货",
-      "quickstart": ""
-    },
-    {
-      "fullName": "hindsightai/hindsight",
-      "desc": "Hindsight: Agent Memory That Learns",
+      "fullName": "shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
       "lang": "Python",
-      "stars": 71952,
-      "todayStars": 1059,
-      "zhDesc": "Hindsight：能够学习的AI代理记忆系统",
-      "comment": "适合需要长期记忆的AI代理应用",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "KKKKhazix/khazix-skills",
-      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "lang": "Python",
-      "stars": 23653,
-      "todayStars": 321,
-      "zhDesc": "数字生命卡兹克开源AI技能合集，支持多模型协作和多种功能",
-      "comment": "适合扩展AI代理功能的开发者",
-      "tag": "插件与Skills",
+      "stars": 48985,
+      "todayStars": 65,
+      "zhDesc": "金融市场语言专用基础模型，提供专业金融分析能力",
+      "comment": "适合金融领域AI应用的开发者",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
       "fullName": "MervinPraison/PraisonAI",
       "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "lang": "Python",
-      "stars": 10129,
-      "todayStars": 203,
-      "zhDesc": "高度监管团队专用私有AI代理，完全离线运行的Python框架",
-      "comment": "适合需要私有AI代理的监管团队",
+      "stars": 10220,
+      "todayStars": 27,
+      "zhDesc": "完全离线运行的私有AI代理框架，适合高度监管环境",
+      "comment": "适合需要私有离线AI解决方案的团队",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "antoniaci/blackbird",
+      "desc": "An OSINT tool to search for accounts by username and email in social networks.",
+      "lang": "Python",
+      "stars": 10708,
+      "todayStars": 61,
+      "zhDesc": "开源情报工具，通过用户名和邮箱搜索社交网络账户",
+      "comment": "适合需要网络账户调查的安全研究员",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "stars": 4006,
+      "todayStars": 247,
+      "zhDesc": "轻量级自托管客户支持台，单文件部署，替代商业解决方案",
+      "comment": "适合需要低成本客户支持系统的团队",
+      "tag": "后端服务",
+      "quickstart": ""
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "stars": 72493,
+      "todayStars": 1198,
+      "zhDesc": "AI代理记忆系统，能够从交互中学习和改进",
+      "comment": "适合需要长期记忆能力的AI应用开发者",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "lang": "Python",
+      "stars": 24377,
+      "todayStars": 813,
+      "zhDesc": "多平台AI聊天代理，支持工作流、知识库和插件集成",
+      "comment": "适合需要多平台AI助手的企业和开发者",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Shubhamsaboo/awesome-llm-apps",
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "lang": "Python",
+      "stars": 147969,
+      "todayStars": 232,
+      "zhDesc": "精选100+免费开源AI代理、技能和RAG应用集合",
+      "comment": "适合寻找AI应用灵感的开发者和研究人员",
       "tag": "AI/Agent",
       "quickstart": ""
     }
