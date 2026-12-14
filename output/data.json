@@ -1,22 +1,18 @@
 {
   "meta": {
-    "dateStr": "2026.12.14",
-    "timeStr": "02:00",
-    "weekday": "周一",
-    "week": 50,
+    "dateStr": "2026.12.15",
+    "timeStr": "03:37",
+    "weekday": "周二",
+    "week": 51,
     "totals": {
-      "delta": 8975,
-      "stars": 1126206
+      "delta": 11771,
+      "stars": 991534
     },
-    "aiCount": 14,
+    "aiCount": 11,
     "langDist": [
       {
         "lang": "Python",
-        "count": 7
-      },
-      {
-        "lang": "JavaScript",
-        "count": 3
+        "count": 5
       },
       {
         "lang": "TypeScript",
@@ -24,10 +20,26 @@
       },
       {
         "lang": "Rust",
+        "count": 2
+      },
+      {
+        "lang": "JavaScript",
         "count": 1
       },
       {
         "lang": "Go",
+        "count": 1
+      },
+      {
+        "lang": "C++",
+        "count": 1
+      },
+      {
+        "lang": "Jupyter Notebook",
+        "count": 1
+      },
+      {
+        "lang": "C",
         "count": 1
       }
     ],
@@ -35,57 +47,90 @@
   },
   "repos": [
     {
+      "fullName": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "lang": "TypeScript",
+      "stars": 103757,
+      "todayStars": 1923,
+      "zhDesc": "AI视频编辑器，支持HTML编写渲染MP4，可使用Claude Code或免费Studio应用",
+      "comment": "适合想用AI创作或编辑视频的开发者",
+      "tag": "编码助手",
+      "quickstart": "AI视频编辑工具，写HTML渲染MP4，支持Claude Code"
+    },
+    {
       "fullName": "mksglu/context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "lang": "JavaScript",
-      "stars": 38728,
-      "todayStars": 1067,
-      "zhDesc": "本地插件隔离工具输出，减少AI编码代理上下文占用99%，支持多种AI工具",
-      "comment": "适合需要优化AI编码代理上下文窗口的开发者",
-      "tag": "插件与Skills",
-      "quickstart": "隔离工具输出的本地插件，大幅减少上下文占用，一键安装即用"
-    },
-    {
-      "fullName": "DietrichGebert/ponytail",
-      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "lang": "JavaScript",
-      "stars": 211623,
-      "todayStars": 1323,
-      "zhDesc": "AI代理优化工具，模拟懒散高级开发思维，减少不必要代码生成",
-      "comment": "适合追求代码简洁高效的开发者",
+      "stars": 40172,
+      "todayStars": 1524,
+      "zhDesc": "本地插件，隔离工具输出，减少上下文占用，支持多种AI编码助手",
+      "comment": "适合需要优化AI编码助手上下文的开发者",
       "tag": "编码助手",
-      "quickstart": "让AI像懒散高级开发者一样思考，自动生成更简洁代码"
+      "quickstart": "AI编码助手上下文优化插件，减少99%上下文占用"
     },
     {
-      "fullName": "cloudflare/security-audit-skill",
-      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "lang": "JavaScript",
-      "stars": 86836,
-      "todayStars": 835,
-      "zhDesc": "AI安全审计技能，多阶段检测并提供机器可读的安全问题报告",
-      "comment": "适合需要自动化安全审计的开发团队",
-      "tag": "AI/Agent",
-      "quickstart": "AI驱动的多阶段安全审计工具，自动生成可读的安全报告"
+      "fullName": "abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "lang": "Go",
+      "stars": 4841,
+      "todayStars": 773,
+      "zhDesc": "单二进制文件自托管客服系统，轻量级替代Intercom、Zendesk",
+      "comment": "适合需要自托管客服系统的中小团队",
+      "tag": "后端服务",
+      "quickstart": "单文件自托管客服系统，轻量级替代商业方案"
+    },
+    {
+      "fullName": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "lang": "Rust",
+      "stars": 12705,
+      "todayStars": 131,
+      "zhDesc": "用Rust重写的Minecraft 26.3版本",
+      "comment": "适合Rust游戏开发爱好者",
+      "tag": "开源好奇货",
+      "quickstart": ""
+    },
+    {
+      "fullName": "openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "lang": "Python",
+      "stars": 29787,
+      "todayStars": 185,
+      "zhDesc": "Codex的技能目录库",
+      "comment": "适合扩展Codex功能的开发者",
+      "tag": "插件与Skills",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars": 79902,
+      "todayStars": 500,
+      "zhDesc": "免费使用Claude Code等多种AI编码助手，提供1.3B+免费token",
+      "comment": "想免费使用AI编码助手的开发者福音",
+      "tag": "编码助手",
+      "quickstart": ""
     },
     {
       "fullName": "twobirdsfly/Hentai-Park",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "lang": "TypeScript",
-      "stars": 11406,
-      "todayStars": 1651,
-      "zhDesc": "跨平台成人内容聚合客户端，支持多类型资源搜索、播放与隐私保护",
-      "comment": "适合需要一站式成人内容体验的用户",
+      "stars": 14790,
+      "todayStars": 3388,
+      "zhDesc": "跨平台成人内容聚合客户端，支持多种资源类型",
+      "comment": "成人内容爱好者的一站式平台",
       "tag": "开源好奇货",
       "quickstart": ""
     },
     {
-      "fullName": "koala73/worldmonitor",
-      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "lang": "TypeScript",
-      "stars": 93986,
-      "todayStars": 606,
-      "zhDesc": "开源全球情报仪表板，实时提供地缘政治、市场风险等关键信息",
-      "comment": "适合需要全球情报分析的研究人员",
+      "fullName": "AlexsJones/llmfit",
+      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "lang": "Rust",
+      "stars": 40676,
+      "todayStars": 553,
+      "zhDesc": "数百种模型与提供商，一键检测硬件兼容性",
+      "comment": "AI模型部署者的硬件检测工具",
       "tag": "数据与工具",
       "quickstart": ""
     },
@@ -93,109 +138,76 @@
       "fullName": "KeygraphHQ/shannon",
       "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "lang": "TypeScript",
-      "stars": 53250,
-      "todayStars": 78,
-      "zhDesc": "AI渗透测试工具，分析源代码识别漏洞并执行真实攻击验证",
-      "comment": "适合需要提前发现Web应用安全漏洞的开发者",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "AlexsJones/llmfit",
-      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "lang": "Rust",
-      "stars": 40093,
-      "todayStars": 193,
-      "zhDesc": "一键检测硬件兼容的AI模型，支持数百种模型和提供商",
-      "comment": "适合需要优化AI模型运行效率的开发者",
-      "tag": "数据与工具",
+      "stars": 53970,
+      "todayStars": 672,
+      "zhDesc": "AI网络安全测试工具，分析源码识别攻击向量并执行真实漏洞利用",
+      "comment": "开发者的AI安全测试助手",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
       "fullName": "NousResearch/hermes-agent",
       "desc": "The agent that grows with you",
       "lang": "Python",
-      "stars": 271526,
-      "todayStars": 579,
-      "zhDesc": "智能成长型AI代理框架，随使用不断优化能力",
-      "comment": "适合需要长期进化的AI应用开发者",
+      "stars": 272194,
+      "todayStars": 676,
+      "zhDesc": "随用户成长而进化的智能体",
+      "comment": "适合需要长期进化的AI智能体项目",
       "tag": "智能体框架",
       "quickstart": ""
     },
     {
-      "fullName": "shiyu-coder/Kronos",
-      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "lang": "Python",
-      "stars": 48985,
-      "todayStars": 65,
-      "zhDesc": "金融市场语言专用基础模型，提供专业金融分析能力",
-      "comment": "适合金融领域AI应用的开发者",
-      "tag": "AI/Agent",
+      "fullName": "qbittorrent/qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "lang": "C++",
+      "stars": 42557,
+      "todayStars": 110,
+      "zhDesc": "开源BitTorrent客户端，无广告功能齐全",
+      "comment": "P2P下载爱好者的优质选择",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
-      "fullName": "MervinPraison/PraisonAI",
-      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "lang": "Python",
-      "stars": 10220,
-      "todayStars": 27,
-      "zhDesc": "完全离线运行的私有AI代理框架，适合高度监管环境",
-      "comment": "适合需要私有离线AI解决方案的团队",
-      "tag": "智能体框架",
+      "fullName": "openai/openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "lang": "Jupyter Notebook",
+      "stars": 78060,
+      "todayStars": 70,
+      "zhDesc": "OpenAI API使用示例与指南集合",
+      "comment": "OpenAI API开发者的实用参考",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Genymobile/scrcpy",
+      "desc": "Display and control your Android device",
+      "lang": "C",
+      "stars": 157683,
+      "todayStars": 310,
+      "zhDesc": "显示和控制Android设备的开源工具",
+      "comment": "Android开发者的远程调试利器",
+      "tag": "移动开发",
       "quickstart": ""
     },
     {
       "fullName": "antoniaci/blackbird",
       "desc": "An OSINT tool to search for accounts by username and email in social networks.",
       "lang": "Python",
-      "stars": 10708,
-      "todayStars": 61,
-      "zhDesc": "开源情报工具，通过用户名和邮箱搜索社交网络账户",
-      "comment": "适合需要网络账户调查的安全研究员",
+      "stars": 11179,
+      "todayStars": 604,
+      "zhDesc": "OSINT工具，通过用户名和邮箱搜索社交网络账户",
+      "comment": "安全研究员的社交媒体账户搜索工具",
       "tag": "数据与工具",
       "quickstart": ""
     },
     {
-      "fullName": "abhinavxd/libredesk",
-      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "lang": "Go",
-      "stars": 4006,
-      "todayStars": 247,
-      "zhDesc": "轻量级自托管客户支持台，单文件部署，替代商业解决方案",
-      "comment": "适合需要低成本客户支持系统的团队",
-      "tag": "后端服务",
-      "quickstart": ""
-    },
-    {
-      "fullName": "hindsightai/hindsight",
-      "desc": "Hindsight: Agent Memory That Learns",
+      "fullName": "shiyu-coder/Kronos",
+      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
       "lang": "Python",
-      "stars": 72493,
-      "todayStars": 1198,
-      "zhDesc": "AI代理记忆系统，能够从交互中学习和改进",
-      "comment": "适合需要长期记忆能力的AI应用开发者",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "lang": "Python",
-      "stars": 24377,
-      "todayStars": 813,
-      "zhDesc": "多平台AI聊天代理，支持工作流、知识库和插件集成",
-      "comment": "适合需要多平台AI助手的企业和开发者",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Shubhamsaboo/awesome-llm-apps",
-      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "lang": "Python",
-      "stars": 147969,
-      "todayStars": 232,
-      "zhDesc": "精选100+免费开源AI代理、技能和RAG应用集合",
-      "comment": "适合寻找AI应用灵感的开发者和研究人员",
+      "stars": 49261,
+      "todayStars": 352,
+      "zhDesc": "金融语言领域的基础模型",
+      "comment": "金融AI应用开发者的专业模型",
       "tag": "AI/Agent",
       "quickstart": ""
     }
