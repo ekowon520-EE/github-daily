@@ -1,214 +1,202 @@
 {
   "meta": {
-    "dateStr": "2026.12.15",
-    "timeStr": "03:37",
-    "weekday": "周二",
+    "dateStr": "2026.12.16",
+    "timeStr": "03:53",
+    "weekday": "周三",
     "week": 51,
     "totals": {
-      "delta": 11771,
-      "stars": 991534
+      "delta": 15233,
+      "stars": 1654863
     },
     "aiCount": 11,
     "langDist": [
       {
         "lang": "Python",
-        "count": 5
+        "count": 7
       },
       {
         "lang": "TypeScript",
-        "count": 3
+        "count": 2
       },
       {
         "lang": "Rust",
         "count": 2
       },
       {
+        "lang": "Shell",
+        "count": 2
+      },
+      {
         "lang": "JavaScript",
-        "count": 1
-      },
-      {
-        "lang": "Go",
-        "count": 1
-      },
-      {
-        "lang": "C++",
-        "count": 1
-      },
-      {
-        "lang": "Jupyter Notebook",
-        "count": 1
-      },
-      {
-        "lang": "C",
-        "count": 1
+        "count": 2
       }
     ],
     "source": "trending"
   },
   "repos": [
     {
+      "fullName": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "stars": 15598,
+      "todayStars": 1689,
+      "zhDesc": "自动化红队渗透测试代理，自主执行黑客任务",
+      "comment": "适合安全研究员和渗透测试专家",
+      "tag": "AI/Agent",
+      "quickstart": "红队自动化渗透测试工具，可自主执行黑客任务"
+    },
+    {
       "fullName": "heygen-com/hyperframes",
       "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "lang": "TypeScript",
-      "stars": 103757,
-      "todayStars": 1923,
-      "zhDesc": "AI视频编辑器，支持HTML编写渲染MP4，可使用Claude Code或免费Studio应用",
-      "comment": "适合想用AI创作或编辑视频的开发者",
+      "stars": 106434,
+      "todayStars": 3188,
+      "zhDesc": "开源AI视频编辑器，支持HTML编写渲染MP4，可与Claude Code等AI工具协作",
+      "comment": "适合视频创作者和AI工具爱好者",
       "tag": "编码助手",
-      "quickstart": "AI视频编辑工具，写HTML渲染MP4，支持Claude Code"
+      "quickstart": "AI驱动的视频编辑器，写HTML代码生成MP4视频"
     },
     {
-      "fullName": "mksglu/context-mode",
-      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "lang": "JavaScript",
-      "stars": 40172,
-      "todayStars": 1524,
-      "zhDesc": "本地插件，隔离工具输出，减少上下文占用，支持多种AI编码助手",
-      "comment": "适合需要优化AI编码助手上下文的开发者",
-      "tag": "编码助手",
-      "quickstart": "AI编码助手上下文优化插件，减少99%上下文占用"
-    },
-    {
-      "fullName": "abhinavxd/libredesk",
-      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "lang": "Go",
-      "stars": 4841,
-      "todayStars": 773,
-      "zhDesc": "单二进制文件自托管客服系统，轻量级替代Intercom、Zendesk",
-      "comment": "适合需要自托管客服系统的中小团队",
-      "tag": "后端服务",
-      "quickstart": "单文件自托管客服系统，轻量级替代商业方案"
+      "fullName": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "stars": 272897,
+      "todayStars": 671,
+      "zhDesc": "可成长型智能代理，随用户需求和能力扩展功能",
+      "comment": "适合需要长期协作的AI应用开发者",
+      "tag": "智能体框架",
+      "quickstart": "随用户成长而进化的智能代理框架"
     },
     {
       "fullName": "horizon-rust/horizon",
       "desc": "Minecraft 26.3 rewritten in Rust.",
       "lang": "Rust",
-      "stars": 12705,
-      "todayStars": 131,
-      "zhDesc": "用Rust重写的Minecraft 26.3版本",
-      "comment": "适合Rust游戏开发爱好者",
-      "tag": "开源好奇货",
-      "quickstart": ""
-    },
-    {
-      "fullName": "openai/skills",
-      "desc": "Skills Catalog for Codex",
-      "lang": "Python",
-      "stars": 29787,
-      "todayStars": 185,
-      "zhDesc": "Codex的技能目录库",
-      "comment": "适合扩展Codex功能的开发者",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Alishahryar1/free-claude-code",
-      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "lang": "Python",
-      "stars": 79902,
-      "todayStars": 500,
-      "zhDesc": "免费使用Claude Code等多种AI编码助手，提供1.3B+免费token",
-      "comment": "想免费使用AI编码助手的开发者福音",
-      "tag": "编码助手",
+      "stars": 13822,
+      "todayStars": 1215,
+      "zhDesc": "用Rust重写的Minecraft 26.3版本游戏",
+      "comment": "适合Rust开发者和Minecraft爱好者",
+      "tag": "游戏开发",
       "quickstart": ""
     },
     {
       "fullName": "twobirdsfly/Hentai-Park",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "lang": "TypeScript",
-      "stars": 14790,
-      "todayStars": 3388,
-      "zhDesc": "跨平台成人内容聚合客户端，支持多种资源类型",
-      "comment": "成人内容爱好者的一站式平台",
-      "tag": "开源好奇货",
-      "quickstart": ""
-    },
-    {
-      "fullName": "AlexsJones/llmfit",
-      "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "lang": "Rust",
-      "stars": 40676,
-      "todayStars": 553,
-      "zhDesc": "数百种模型与提供商，一键检测硬件兼容性",
-      "comment": "AI模型部署者的硬件检测工具",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "KeygraphHQ/shannon",
-      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "lang": "TypeScript",
-      "stars": 53970,
-      "todayStars": 672,
-      "zhDesc": "AI网络安全测试工具，分析源码识别攻击向量并执行真实漏洞利用",
-      "comment": "开发者的AI安全测试助手",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "NousResearch/hermes-agent",
-      "desc": "The agent that grows with you",
-      "lang": "Python",
-      "stars": 272194,
-      "todayStars": 676,
-      "zhDesc": "随用户成长而进化的智能体",
-      "comment": "适合需要长期进化的AI智能体项目",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "qbittorrent/qBittorrent",
-      "desc": "qBittorrent BitTorrent client",
-      "lang": "C++",
-      "stars": 42557,
-      "todayStars": 110,
-      "zhDesc": "开源BitTorrent客户端，无广告功能齐全",
-      "comment": "P2P下载爱好者的优质选择",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "openai/openai-cookbook",
-      "desc": "Examples and guides for using the OpenAI API",
-      "lang": "Jupyter Notebook",
-      "stars": 78060,
-      "todayStars": 70,
-      "zhDesc": "OpenAI API使用示例与指南集合",
-      "comment": "OpenAI API开发者的实用参考",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Genymobile/scrcpy",
-      "desc": "Display and control your Android device",
-      "lang": "C",
-      "stars": 157683,
-      "todayStars": 310,
-      "zhDesc": "显示和控制Android设备的开源工具",
-      "comment": "Android开发者的远程调试利器",
+      "stars": 17215,
+      "todayStars": 2655,
+      "zhDesc": "跨平台成人内容聚合客户端，支持多格式资源搜索播放",
+      "comment": "适合成人内容消费者",
       "tag": "移动开发",
       "quickstart": ""
     },
     {
-      "fullName": "antoniaci/blackbird",
-      "desc": "An OSINT tool to search for accounts by username and email in social networks.",
-      "lang": "Python",
-      "stars": 11179,
-      "todayStars": 604,
-      "zhDesc": "OSINT工具，通过用户名和邮箱搜索社交网络账户",
-      "comment": "安全研究员的社交媒体账户搜索工具",
-      "tag": "数据与工具",
+      "fullName": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars": 338411,
+      "todayStars": 589,
+      "zhDesc": "智能体技能框架和实用的软件开发方法论",
+      "comment": "适合追求高效开发的工程师",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "lang": "JavaScript",
+      "stars": 41061,
+      "todayStars": 970,
+      "zhDesc": "本地插件，减少编码代理上下文窗口中的工具输出数据",
+      "comment": "适合使用AI编码工具的开发者",
+      "tag": "编码助手",
       "quickstart": ""
     },
     {
       "fullName": "shiyu-coder/Kronos",
       "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
       "lang": "Python",
-      "stars": 49261,
-      "todayStars": 352,
-      "zhDesc": "金融语言领域的基础模型",
-      "comment": "金融AI应用开发者的专业模型",
+      "stars": 49401,
+      "todayStars": 109,
+      "zhDesc": "金融语言基础模型，专为金融市场数据分析设计",
+      "comment": "适合金融分析师和量化交易员",
       "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "stars": 348092,
+      "todayStars": 904,
+      "zhDesc": "工程师实用技能集，来自开发者的真实经验",
+      "comment": "适合追求高效开发的软件工程师",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "lang": "Rust",
+      "stars": 1714,
+      "todayStars": 616,
+      "zhDesc": "快速的原生Microsoft Teams聊天客户端",
+      "comment": "Teams用户和Rust开发者",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars": 9080,
+      "todayStars": 232,
+      "zhDesc": "OpenAI官方插件系统，扩展AI功能",
+      "comment": "AI应用开发者和ChatGPT用户",
+      "tag": "插件与Skills",
+      "quickstart": ""
+    },
+    {
+      "fullName": "debpalash/VoiceStudio",
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "lang": "Python",
+      "stars": 128424,
+      "todayStars": 826,
+      "zhDesc": "开源本地语音处理工具，支持克隆、设计、配音等646种语言",
+      "comment": "语音处理开发者和内容创作者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "lang": "Python",
+      "stars": 80428,
+      "todayStars": 761,
+      "zhDesc": "免费使用Claude Code等多种AI编码工具，支持多平台",
+      "comment": "想免费使用AI编码工具的开发者",
+      "tag": "编码助手",
+      "quickstart": ""
+    },
+    {
+      "fullName": "openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "lang": "Python",
+      "stars": 30195,
+      "todayStars": 509,
+      "zhDesc": "Codex技能目录，提供各种AI编程能力",
+      "comment": "AI编程工具使用者和开发者",
+      "tag": "插件与Skills",
+      "quickstart": ""
+    },
+    {
+      "fullName": "microsoft/markitdown",
+      "desc": "Python tool for converting files and office documents to Markdown.",
+      "lang": "Python",
+      "stars": 202091,
+      "todayStars": 299,
+      "zhDesc": "Python工具，可将各类文件和Office文档转换为Markdown",
+      "comment": "文档处理和Markdown用户",
+      "tag": "数据与工具",
       "quickstart": ""
     }
   ]
