@@ -1,21 +1,21 @@
 {
   "meta": {
-    "dateStr": "2026.12.17",
-    "timeStr": "14:40",
-    "weekday": "周四",
+    "dateStr": "2026.12.18",
+    "timeStr": "12:25",
+    "weekday": "周五",
     "week": 51,
     "totals": {
-      "delta": 10842,
-      "stars": 821808
+      "delta": 8782,
+      "stars": 1023879
     },
-    "aiCount": 12,
+    "aiCount": 13,
     "langDist": [
       {
         "lang": "Python",
-        "count": 6
+        "count": 7
       },
       {
-        "lang": "Rust",
+        "lang": "Shell",
         "count": 2
       },
       {
@@ -27,15 +27,11 @@
         "count": 1
       },
       {
-        "lang": "TypeScript",
-        "count": 1
-      },
-      {
         "lang": "HTML",
         "count": 1
       },
       {
-        "lang": "Shell",
+        "lang": "Rust",
         "count": 1
       },
       {
@@ -50,120 +46,54 @@
       "fullName": "openai/plugins",
       "desc": "OpenAI Plugins",
       "lang": "JavaScript",
-      "stars": 10431,
-      "todayStars": 620,
-      "zhDesc": "OpenAI官方插件系统，扩展AI模型功能，支持第三方应用集成",
-      "comment": "适合想为ChatGPT添加自定义功能的开发者",
+      "stars": 11425,
+      "todayStars": 1248,
+      "zhDesc": "OpenAI官方插件系统，扩展ChatGPT功能，支持第三方API集成",
+      "comment": "适合想扩展ChatGPT能力的开发者",
       "tag": "插件与Skills",
-      "quickstart": "OpenAI官方插件平台，让AI模型连接外部工具和数据源"
-    },
-    {
-      "fullName": "danieldaeschle/rusty-teams",
-      "desc": "A fast, native Microsoft Teams chat client.",
-      "lang": "Rust",
-      "stars": 2739,
-      "todayStars": 825,
-      "zhDesc": "原生Microsoft Teams聊天客户端，Rust编写，性能优异",
-      "comment": "适合追求高效Teams体验的开发者",
-      "tag": "DevOps工具",
-      "quickstart": "Rust编写的原生Teams客户端，轻量快速，跨平台支持"
-    },
-    {
-      "fullName": "heygen-com/hyperframes",
-      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "lang": "TypeScript",
-      "stars": 109003,
-      "todayStars": 2118,
-      "zhDesc": "开源AI视频编辑器，支持HTML编写，渲染MP4视频",
-      "comment": "适合想用AI辅助视频创作的开发者",
-      "tag": "AI/Agent",
-      "quickstart": "AI驱动的视频编辑器，写HTML代码生成视频，简单易上手"
-    },
-    {
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "stars": 71631,
-      "todayStars": 753,
-      "zhDesc": "Claude Code最佳实践指南，从风格编码到智能体工程",
-      "comment": "适合想提升Claude使用效率的开发者",
-      "tag": "编码助手",
-      "quickstart": ""
+      "quickstart": "OpenAI官方插件平台，让ChatGPT能调用外部API"
     },
     {
       "fullName": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "stars": 349960,
-      "todayStars": 1313,
-      "zhDesc": "真正工程师的技能集，来自.agents目录的实用工具",
-      "comment": "适合提升工程效率的开发者",
-      "tag": "数据与工具",
-      "quickstart": ""
+      "stars": 351060,
+      "todayStars": 1347,
+      "zhDesc": "实用工程技能库，来自.agents目录的实战经验",
+      "comment": "适合想提升工程效率的开发者",
+      "tag": "编码助手",
+      "quickstart": "工程师必备技能集合，直接从.agents目录获取"
     },
     {
-      "fullName": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars": 72708,
+      "todayStars": 1265,
+      "zhDesc": "从Vibe编码到智能体工程，Claude代码实践指南",
+      "comment": "适合想提升Claude使用效果的开发者",
+      "tag": "编码助手",
+      "quickstart": "Claude代码最佳实践指南，提升AI辅助编程效果"
+    },
+    {
+      "fullName": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
       "lang": "Python",
-      "stars": 18274,
-      "todayStars": 2614,
-      "zhDesc": "红队自动化黑客代理，自主执行渗透测试任务",
-      "comment": "适合安全研究人员和渗透测试专家",
+      "stars": 6101,
+      "todayStars": 265,
+      "zhDesc": "Google Gemini API技能库，支持模型和智能体交互",
+      "comment": "适合使用Google AI的开发者",
       "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "Zaneris/passenger",
-      "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "lang": "C#",
-      "stars": 1970,
-      "todayStars": 523,
-      "zhDesc": "跨平台C#/.NET IDE，内置调试器、分析器和XAML工具",
-      "comment": "适合.NET开发者寻找轻量级IDE",
-      "tag": "前端开发",
-      "quickstart": ""
-    },
-    {
-      "fullName": "horizon-rust/horizon",
-      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "fullName": "danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
       "lang": "Rust",
-      "stars": 14954,
-      "todayStars": 1040,
-      "zhDesc": "用Rust重写的Minecraft 26.3版本，性能优化",
-      "comment": "适合Minecraft爱好者和Rust开发者",
-      "tag": "硬件与机器人",
-      "quickstart": ""
-    },
-    {
-      "fullName": "jamwithai/production-agentic-rag-course",
-      "desc": "",
-      "lang": "Python",
-      "stars": 11031,
-      "todayStars": 173,
-      "zhDesc": "生产级智能体RAG课程，实践导向的AI应用开发",
-      "comment": "适合想学习AI应用实战的开发者",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "vllm-project/vllm-ascend",
-      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "lang": "Python",
-      "stars": 3411,
-      "todayStars": 6,
-      "zhDesc": "社区维护的vLLM华为昇腾硬件插件，优化AI推理性能",
-      "comment": "适合使用昇腾硬件的AI开发者",
-      "tag": "后端服务",
-      "quickstart": ""
-    },
-    {
-      "fullName": "aquasecurity/trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "lang": "Go",
-      "stars": 40577,
-      "todayStars": 48,
-      "zhDesc": "全方位安全扫描工具，检测漏洞、配置错误和密钥泄露",
-      "comment": "适合DevOps和安全团队",
+      "stars": 3100,
+      "todayStars": 670,
+      "zhDesc": "原生Rust实现的Microsoft Teams聊天客户端，性能优异",
+      "comment": "适合追求高性能Teams体验的用户",
       "tag": "DevOps工具",
       "quickstart": ""
     },
@@ -171,10 +101,10 @@
       "fullName": "gofiber/fiber",
       "desc": "⚡️ Express inspired web framework written in Go",
       "lang": "Go",
-      "stars": 40771,
-      "todayStars": 33,
-      "zhDesc": "受Express.js启发的高性能Go Web框架",
-      "comment": "适合Node.js开发者转向Go语言",
+      "stars": 41013,
+      "todayStars": 385,
+      "zhDesc": "受Express.js启发的高性能Go Web框架，简洁易用",
+      "comment": "适合Go开发者快速构建Web应用",
       "tag": "后端服务",
       "quickstart": ""
     },
@@ -182,33 +112,99 @@
       "fullName": "commaai/openpilot",
       "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "lang": "Python",
-      "stars": 64870,
-      "todayStars": 359,
-      "zhDesc": "机器人操作系统，升级300+车型的驾驶辅助系统",
-      "comment": "适合自动驾驶和汽车技术爱好者",
+      "stars": 65441,
+      "todayStars": 218,
+      "zhDesc": "机器人操作系统，已支持300+车型的驾驶辅助系统升级",
+      "comment": "适合自动驾驶和机器人爱好者",
       "tag": "硬件与机器人",
       "quickstart": ""
     },
     {
-      "fullName": "wshobson/agents",
-      "desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+      "fullName": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars": 40871,
+      "todayStars": 369,
+      "zhDesc": "多平台安全扫描工具，检测漏洞、配置错误和密钥泄露",
+      "comment": "重视安全DevOps团队的必备工具",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Zaneris/passenger",
+      "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "lang": "C#",
+      "stars": 2192,
+      "todayStars": 386,
+      "zhDesc": "跨平台C#和.NET IDE，提供调试、热重载和性能分析功能",
+      "comment": "适合C#开发者提升开发效率",
+      "tag": "前端开发",
+      "quickstart": ""
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "stars": 43859,
-      "todayStars": 221,
-      "zhDesc": "多AI工具插件系统，Markdown编写，适配多种AI助手",
-      "comment": "适合使用多种AI工具的开发者",
-      "tag": "插件与Skills",
+      "stars": 19338,
+      "todayStars": 1419,
+      "zhDesc": "自动化红队攻击工具，模拟黑客攻击行为",
+      "comment": "适合网络安全测试人员",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "stars": 339893,
+      "todayStars": 571,
+      "zhDesc": "智能体技能框架与软件开发方法论，实用性强",
+      "comment": "适合探索AI辅助开发的开发者",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "jamwithai/production-agentic-rag-course",
+      "desc": "",
+      "lang": "Python",
+      "stars": 11160,
+      "todayStars": 374,
+      "zhDesc": "生产级智能体RAG系统实践课程，实战性强",
+      "comment": "适合想构建智能问答系统的开发者",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "lang": "Python",
+      "stars": 3453,
+      "todayStars": 136,
+      "zhDesc": "vLLM在华为昇腾硬件上的社区维护插件",
+      "comment": "适合使用昇腾硬件的AI开发者",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
       "fullName": "anthropics/knowledge-work-plugins",
       "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "lang": "Python",
-      "stars": 38327,
-      "todayStars": 196,
-      "zhDesc": "知识工作者开源插件库，专为Claude Cowork设计",
-      "comment": "适合知识工作者提升协作效率",
+      "stars": 38395,
+      "todayStars": 78,
+      "zhDesc": "Claude Cowork知识工作插件库，专为知识工作者设计",
+      "comment": "适合需要AI辅助知识工作的用户",
       "tag": "插件与Skills",
+      "quickstart": ""
+    },
+    {
+      "fullName": "Wan-Video/Wan2.1",
+      "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "lang": "Python",
+      "stars": 17729,
+      "todayStars": 51,
+      "zhDesc": "开源先进的大规模视频生成模型，支持高质量视频创作",
+      "comment": "适合AI视频生成研究者和开发者",
+      "tag": "AI/Agent",
       "quickstart": ""
     }
   ]
