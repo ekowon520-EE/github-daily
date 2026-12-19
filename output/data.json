@@ -1,29 +1,33 @@
 {
   "meta": {
-    "dateStr": "2026.12.18",
-    "timeStr": "12:25",
-    "weekday": "周五",
+    "dateStr": "2026.12.19",
+    "timeStr": "13:47",
+    "weekday": "周六",
     "week": 51,
     "totals": {
-      "delta": 8782,
-      "stars": 1023879
+      "delta": 7617,
+      "stars": 1026231
     },
-    "aiCount": 13,
+    "aiCount": 14,
     "langDist": [
       {
         "lang": "Python",
-        "count": 7
+        "count": 6
       },
       {
         "lang": "Shell",
         "count": 2
       },
       {
-        "lang": "Go",
-        "count": 2
+        "lang": "TypeScript",
+        "count": 1
       },
       {
         "lang": "JavaScript",
+        "count": 1
+      },
+      {
+        "lang": "C",
         "count": 1
       },
       {
@@ -31,11 +35,15 @@
         "count": 1
       },
       {
+        "lang": "Java",
+        "count": 1
+      },
+      {
         "lang": "Rust",
         "count": 1
       },
       {
-        "lang": "C#",
+        "lang": "Go",
         "count": 1
       }
     ],
@@ -43,168 +51,168 @@
   },
   "repos": [
     {
-      "fullName": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "lang": "JavaScript",
-      "stars": 11425,
-      "todayStars": 1248,
-      "zhDesc": "OpenAI官方插件系统，扩展ChatGPT功能，支持第三方API集成",
-      "comment": "适合想扩展ChatGPT能力的开发者",
-      "tag": "插件与Skills",
-      "quickstart": "OpenAI官方插件平台，让ChatGPT能调用外部API"
-    },
-    {
       "fullName": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "stars": 351060,
-      "todayStars": 1347,
-      "zhDesc": "实用工程技能库，来自.agents目录的实战经验",
+      "stars": 352249,
+      "todayStars": 1243,
+      "zhDesc": "工程师实用技能集，直接来自.agents目录的实战经验。",
       "comment": "适合想提升工程效率的开发者",
-      "tag": "编码助手",
-      "quickstart": "工程师必备技能集合，直接从.agents目录获取"
+      "tag": "插件与Skills",
+      "quickstart": "工程师实用技能集，直接从.agents目录获取"
     },
     {
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "lang": "HTML",
-      "stars": 72708,
-      "todayStars": 1265,
-      "zhDesc": "从Vibe编码到智能体工程，Claude代码实践指南",
-      "comment": "适合想提升Claude使用效果的开发者",
-      "tag": "编码助手",
-      "quickstart": "Claude代码最佳实践指南，提升AI辅助编程效果"
+      "fullName": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "stars": 4250,
+      "todayStars": 677,
+      "zhDesc": "通过代码生成电影级启动画面和动态设计，由编程AI导演。",
+      "comment": "适合追求酷炫视觉效果的开发者",
+      "tag": "AI/Agent",
+      "quickstart": "代码生成电影级启动画面，编程AI导演创作"
+    },
+    {
+      "fullName": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "lang": "JavaScript",
+      "stars": 12080,
+      "todayStars": 1136,
+      "zhDesc": "OpenAI官方插件系统，扩展AI能力边界。",
+      "comment": "适合想增强ChatGPT功能的开发者",
+      "tag": "插件与Skills",
+      "quickstart": "OpenAI官方插件系统，扩展AI能力"
+    },
+    {
+      "fullName": "php/php-src",
+      "desc": "The PHP Interpreter",
+      "lang": "C",
+      "stars": 42005,
+      "todayStars": 24,
+      "zhDesc": "PHP解释器源代码，Web开发核心语言实现。",
+      "comment": "适合PHP开发者和语言研究者",
+      "tag": "后端服务",
+      "quickstart": ""
     },
     {
       "fullName": "google-gemini/gemini-skills",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
       "lang": "Python",
-      "stars": 6101,
-      "todayStars": 265,
-      "zhDesc": "Google Gemini API技能库，支持模型和智能体交互",
-      "comment": "适合使用Google AI的开发者",
+      "stars": 6664,
+      "todayStars": 718,
+      "zhDesc": "Gemini API技能集，支持模型和代理交互。",
+      "comment": "适合Gemini AI开发者",
       "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "danieldaeschle/rusty-teams",
-      "desc": "A fast, native Microsoft Teams chat client.",
-      "lang": "Rust",
-      "stars": 3100,
-      "todayStars": 670,
-      "zhDesc": "原生Rust实现的Microsoft Teams聊天客户端，性能优异",
-      "comment": "适合追求高性能Teams体验的用户",
-      "tag": "DevOps工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "gofiber/fiber",
-      "desc": "⚡️ Express inspired web framework written in Go",
-      "lang": "Go",
-      "stars": 41013,
-      "todayStars": 385,
-      "zhDesc": "受Express.js启发的高性能Go Web框架，简洁易用",
-      "comment": "适合Go开发者快速构建Web应用",
-      "tag": "后端服务",
       "quickstart": ""
     },
     {
       "fullName": "commaai/openpilot",
       "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "lang": "Python",
-      "stars": 65441,
-      "todayStars": 218,
-      "zhDesc": "机器人操作系统，已支持300+车型的驾驶辅助系统升级",
+      "stars": 65897,
+      "todayStars": 719,
+      "zhDesc": "机器人操作系统，已升级300多款汽车的驾驶辅助系统。",
       "comment": "适合自动驾驶和机器人爱好者",
       "tag": "硬件与机器人",
       "quickstart": ""
     },
     {
-      "fullName": "aquasecurity/trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "lang": "Go",
-      "stars": 40871,
-      "todayStars": 369,
-      "zhDesc": "多平台安全扫描工具，检测漏洞、配置错误和密钥泄露",
-      "comment": "重视安全DevOps团队的必备工具",
-      "tag": "DevOps工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Zaneris/passenger",
-      "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "lang": "C#",
-      "stars": 2192,
-      "todayStars": 386,
-      "zhDesc": "跨平台C#和.NET IDE，提供调试、热重载和性能分析功能",
-      "comment": "适合C#开发者提升开发效率",
-      "tag": "前端开发",
-      "quickstart": ""
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "lang": "Python",
-      "stars": 19338,
-      "todayStars": 1419,
-      "zhDesc": "自动化红队攻击工具，模拟黑客攻击行为",
-      "comment": "适合网络安全测试人员",
-      "tag": "数据与工具",
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "lang": "HTML",
+      "stars": 73730,
+      "todayStars": 1184,
+      "zhDesc": "从风格编码到智能体工程，让Claude更完美的实践指南。",
+      "comment": "想提升Claude使用效率的开发者",
+      "tag": "编码助手",
       "quickstart": ""
     },
     {
       "fullName": "obra/superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
       "lang": "Shell",
-      "stars": 339893,
-      "todayStars": 571,
-      "zhDesc": "智能体技能框架与软件开发方法论，实用性强",
-      "comment": "适合探索AI辅助开发的开发者",
+      "stars": 340528,
+      "todayStars": 712,
+      "zhDesc": "有效的智能体技能框架和软件开发方法论。",
+      "comment": "适合追求高效开发流程的团队",
       "tag": "智能体框架",
       "quickstart": ""
     },
     {
-      "fullName": "jamwithai/production-agentic-rag-course",
-      "desc": "",
-      "lang": "Python",
-      "stars": 11160,
-      "todayStars": 374,
-      "zhDesc": "生产级智能体RAG系统实践课程，实战性强",
-      "comment": "适合想构建智能问答系统的开发者",
-      "tag": "AI/Agent",
+      "fullName": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "stars": 4095,
+      "todayStars": 68,
+      "zhDesc": "开放的多模态数据与AI目录系统。",
+      "comment": "适合数据科学家和AI工程师",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars": 10671,
+      "todayStars": 24,
+      "zhDesc": "开源本地优先AI笔记本，无机器人，本地SQLite，支持自带密钥。",
+      "comment": "注重隐私的会议记录者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "stars": 41147,
+      "todayStars": 323,
+      "zhDesc": "容器、K8s、代码库等多环境安全漏洞扫描工具。",
+      "comment": "DevOps和安全工程师必备工具",
+      "tag": "DevOps工具",
       "quickstart": ""
     },
     {
       "fullName": "vllm-project/vllm-ascend",
       "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "lang": "Python",
-      "stars": 3453,
-      "todayStars": 136,
-      "zhDesc": "vLLM在华为昇腾硬件上的社区维护插件",
-      "comment": "适合使用昇腾硬件的AI开发者",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "anthropics/knowledge-work-plugins",
-      "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
-      "lang": "Python",
-      "stars": 38395,
-      "todayStars": 78,
-      "zhDesc": "Claude Cowork知识工作插件库，专为知识工作者设计",
-      "comment": "适合需要AI辅助知识工作的用户",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "Wan-Video/Wan2.1",
-      "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
-      "lang": "Python",
-      "stars": 17729,
-      "todayStars": 51,
-      "zhDesc": "开源先进的大规模视频生成模型，支持高质量视频创作",
-      "comment": "适合AI视频生成研究者和开发者",
+      "stars": 3528,
+      "todayStars": 22,
+      "zhDesc": "社区维护的华为昇腾vLLM硬件插件。",
+      "comment": "昇腾硬件AI开发者",
       "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "stars": 3869,
+      "todayStars": 38,
+      "zhDesc": "物理AI模型研究、实现、训练和部署的开源框架。",
+      "comment": "物理模拟和AI研究者",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "stars": 15327,
+      "todayStars": 654,
+      "zhDesc": "AI代理自动运行150+网络安全工具，实现自动化渗透测试。",
+      "comment": "网络安全和渗透测试专家",
+      "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "anthropics/claude-plugins-official",
+      "desc": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "lang": "Python",
+      "stars": 50191,
+      "todayStars": 75,
+      "zhDesc": "Anthropic官方管理的优质Claude代码插件目录。",
+      "comment": "Claude用户扩展功能必备",
+      "tag": "插件与Skills",
       "quickstart": ""
     }
   ]
