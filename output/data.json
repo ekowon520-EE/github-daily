@@ -1,14 +1,14 @@
 {
   "meta": {
-    "dateStr": "2026.12.21",
-    "timeStr": "10:08",
-    "weekday": "周一",
+    "dateStr": "2026.12.22",
+    "timeStr": "02:54",
+    "weekday": "周二",
     "week": 52,
     "totals": {
-      "delta": 7614,
-      "stars": 492049
+      "delta": 11369,
+      "stars": 676735
     },
-    "aiCount": 12,
+    "aiCount": 14,
     "langDist": [
       {
         "lang": "Python",
@@ -16,7 +16,7 @@
       },
       {
         "lang": "TypeScript",
-        "count": 4
+        "count": 2
       },
       {
         "lang": "Rust",
@@ -24,14 +24,18 @@
       },
       {
         "lang": "JavaScript",
+        "count": 2
+      },
+      {
+        "lang": "Go",
         "count": 1
       },
       {
-        "lang": "C",
+        "lang": "C++",
         "count": 1
       },
       {
-        "lang": "Assembly",
+        "lang": "HTML",
         "count": 1
       }
     ],
@@ -39,168 +43,168 @@
   },
   "repos": [
     {
-      "fullName": "google/GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "lang": "Python",
-      "stars": 4357,
-      "todayStars": 1240,
-      "zhDesc": "开源参数化人体模型与感知系统生态，包含GNM头部模型。",
-      "comment": "适合AI人体建模与感知研究的开发者",
-      "tag": "数据与工具",
-      "quickstart": "开源人体模型感知系统，提供参数化建模能力"
-    },
-    {
-      "fullName": "HiveForensics-AI/knolo-core",
-      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "lang": "JavaScript",
-      "stars": 857,
-      "todayStars": 327,
-      "zhDesc": "AI智能体间共享知识开放框架，将知识打包为可验证的知识镜像。",
-      "comment": "适合需要AI智能体知识共享的开发者",
-      "tag": "智能体框架",
-      "quickstart": "AI智能体知识共享框架，打包知识为可验证镜像"
-    },
-    {
       "fullName": "Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "lang": "TypeScript",
-      "stars": 7000,
-      "todayStars": 1369,
-      "zhDesc": "通过代码创建电影式启动影片和动态设计，由编程助手指导。",
-      "comment": "适合想用代码创建动态视觉效果的设计师",
-      "tag": "编码助手",
-      "quickstart": "代码生成电影式动态设计，由编程助手指导创作"
+      "stars": 8514,
+      "todayStars": 1919,
+      "zhDesc": "代码生成电影开场动画与动态设计，由AI编程助手执导",
+      "comment": "适合想用代码创作电影级视觉效果的创意开发者",
+      "tag": "AI/Agent",
+      "quickstart": "代码驱动的电影级动态设计工具，AI编程助手执导创作"
     },
     {
-      "fullName": "ag-ui-protocol/ag-ui",
-      "desc": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "fullName": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "stars": 6297,
+      "todayStars": 1826,
+      "zhDesc": "开源参数化人体模型与感知系统生态，包含GNM头部模型",
+      "comment": "适合需要人体建模与感知能力的AI开发者",
+      "tag": "AI/Agent",
+      "quickstart": "谷歌开源人体模型系统，参数化设计与感知能力"
+    },
+    {
+      "fullName": "openhackai/OpenHack",
+      "desc": "The #1 Open Source Pentest Harness",
       "lang": "TypeScript",
-      "stars": 23380,
-      "todayStars": 57,
-      "zhDesc": "智能体-用户交互协议，将智能体引入前端应用。",
-      "comment": "适合想在前端集成AI智能体的开发者",
-      "tag": "AI/Agent",
-      "quickstart": ""
+      "stars": 3862,
+      "todayStars": 1189,
+      "zhDesc": "顶级开源渗透测试工具集，安全测试必备",
+      "comment": "适合网络安全专家与渗透测试工程师",
+      "tag": "DevOps工具",
+      "quickstart": "开源渗透测试工具集，一站式安全测试解决方案"
     },
     {
-      "fullName": "1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "lang": "Rust",
-      "stars": 23092,
-      "todayStars": 180,
-      "zhDesc": "高性能Rust编写编码代理工具，专为多代理开发工作流设计。",
-      "comment": "适合需要高性能多代理编码环境的开发者",
-      "tag": "编码助手",
-      "quickstart": ""
-    },
-    {
-      "fullName": "antirez/ds4",
-      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "lang": "C",
-      "stars": 25068,
-      "todayStars": 202,
-      "zhDesc": "DeepSeek 4 Flash和PRO本地推理引擎，支持Metal、CUDA和ROCm。",
-      "comment": "适合需要在本地运行大模型的开发者",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "fullName": "debpalash/VoiceStudio",
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "lang": "Python",
-      "stars": 52829,
-      "todayStars": 613,
-      "zhDesc": "3800+可重用AI代理技能，支持Claude Code、Codex等，提供本地目录发现功能。",
-      "comment": "适合想扩展AI代理能力的开发者",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "google-research/harness2",
-      "desc": "",
-      "lang": "Python",
-      "stars": 30988,
-      "todayStars": 352,
-      "zhDesc": "Google研究团队开发的AI模型训练框架。",
-      "comment": "适合AI研究者和模型训练工程师",
-      "tag": "AI/Agent",
-      "quickstart": ""
-    },
-    {
-      "fullName": "SnailSploit/Claude-Red",
-      "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "lang": "Python",
-      "stars": 13003,
-      "todayStars": 188,
-      "zhDesc": "Claude技能系统的安全攻击技能库，提供专家级方法论。",
-      "comment": "适合安全研究人员和渗透测试专家",
-      "tag": "插件与Skills",
+      "stars": 132858,
+      "todayStars": 1738,
+      "zhDesc": "开源本地语音克隆设计工具，支持646种语言",
+      "comment": "适合需要语音合成与视频配音的内容创作者",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
       "fullName": "fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "lang": "Rust",
-      "stars": 11832,
-      "todayStars": 533,
-      "zhDesc": "开源本地优先AI笔记本，专为私人会议设计，无机器人，本地SQLite。",
-      "comment": "适合注重隐私的会议记录需求",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "immich-app/immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "lang": "TypeScript",
-      "stars": 123014,
-      "todayStars": 682,
-      "zhDesc": "高性能自托管照片和视频管理解决方案。",
-      "comment": "适合需要私有媒体库的个人和小团队",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "openhackai/OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "lang": "TypeScript",
-      "stars": 3018,
-      "todayStars": 511,
-      "zhDesc": "顶级开源渗透测试工具集。",
-      "comment": "适合网络安全专家和渗透测试人员",
-      "tag": "DevOps工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "ZigZagBoi1/V14.00-v14.23-Research",
-      "desc": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "lang": "Assembly",
-      "stars": 956,
-      "todayStars": 42,
-      "zhDesc": "开源PS5 14.00-14.23内核读写越狱研究，内核读写已完成。",
-      "comment": "适合PS5安全研究者和开发者",
-      "tag": "硬件与机器人",
-      "quickstart": ""
-    },
-    {
-      "fullName": "debpalash/VoiceStudio",
-      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "lang": "Python",
-      "stars": 131594,
-      "todayStars": 659,
-      "zhDesc": "开源本地ElevenLabs替代品，支持646种语言的语音克隆和视频配音。",
-      "comment": "适合需要本地语音处理的多语言创作者",
-      "tag": "数据与工具",
+      "stars": 12389,
+      "todayStars": 791,
+      "zhDesc": "开源本地优先AI会议笔记，无机器人干扰，SQLite存储",
+      "comment": "适合注重隐私的会议记录者与团队协作",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
       "fullName": "HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "lang": "Python",
-      "stars": 41061,
-      "todayStars": 659,
-      "zhDesc": "个人交易代理助手，提供交易决策支持。",
-      "comment": "适合加密货币和股票交易者",
+      "stars": 41546,
+      "todayStars": 302,
+      "zhDesc": "个人交易AI助手，提供交易决策支持",
+      "comment": "适合需要AI辅助交易的投资者",
       "tag": "AI/Agent",
+      "quickstart": ""
+    },
+    {
+      "fullName": "NVIDIA/garak",
+      "desc": "the LLM vulnerability scanner",
+      "lang": "Python",
+      "stars": 11677,
+      "todayStars": 647,
+      "zhDesc": "大语言模型漏洞扫描工具，安全检测必备",
+      "comment": "适合LLM开发与安全研究人员",
+      "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "scenario-labs/skills",
+      "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "lang": "Python",
+      "stars": 5551,
+      "todayStars": 102,
+      "zhDesc": "AI代理生成高质量图像、视频、音频和3D内容，模型选择与品牌一致性",
+      "comment": "适合需要AI生成多媒体内容的创意团队",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "affaan-m/ECC",
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "lang": "JavaScript",
+      "stars": 326187,
+      "todayStars": 630,
+      "zhDesc": "AI代理性能优化系统，技能、本能、记忆与安全增强",
+      "comment": "想提升AI编码助手性能的开发者必备",
+      "tag": "编码助手",
+      "quickstart": ""
+    },
+    {
+      "fullName": "1jehuang/jcode",
+      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "lang": "Rust",
+      "stars": 23374,
+      "todayStars": 454,
+      "zhDesc": "Rust编写的高性能编码代理工具，支持多代理开发工作流",
+      "comment": "适合需要高性能多代理开发的专业开发者",
+      "tag": "编码助手",
+      "quickstart": ""
+    },
+    {
+      "fullName": "HuskerMinion/techo5",
+      "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "lang": "Go",
+      "stars": 1644,
+      "todayStars": 158,
+      "zhDesc": "Echo Show 5开源固件，Alpine Linux替代Android，无Alexa",
+      "comment": "适合想改造智能家居设备的DIY爱好者",
+      "tag": "硬件与机器人",
+      "quickstart": ""
+    },
+    {
+      "fullName": "HiveForensics-AI/knolo-core",
+      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "lang": "JavaScript",
+      "stars": 1131,
+      "todayStars": 471,
+      "zhDesc": "AI代理知识共享框架，可打包验证知识镜像",
+      "comment": "需要AI间知识共享与验证的开发者",
+      "tag": "智能体框架",
+      "quickstart": ""
+    },
+    {
+      "fullName": "deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "lang": "C++",
+      "stars": 11500,
+      "todayStars": 482,
+      "zhDesc": "高性能分布式文件系统，专为AI训练与推理优化",
+      "comment": "适合大规模AI模型训练的工程师",
+      "tag": "后端服务",
+      "quickstart": ""
+    },
+    {
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "lang": "Python",
+      "stars": 78047,
+      "todayStars": 110,
+      "zhDesc": "LLM驱动的多市场股票分析系统，实时数据与决策支持",
+      "comment": "适合需要AI辅助的股票投资者",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "MengTo/Skills",
+      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "lang": "HTML",
+      "stars": 12158,
+      "todayStars": 550,
+      "zhDesc": "设计师与建造者的AI代理技能，支持多种AI编码工具",
+      "comment": "想用AI工具开发应用与游戏的设计师",
+      "tag": "插件与Skills",
       "quickstart": ""
     }
   ]
