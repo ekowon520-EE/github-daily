@@ -1,18 +1,26 @@
 {
   "meta": {
-    "dateStr": "2026.12.23",
-    "timeStr": "00:41",
-    "weekday": "周三",
+    "dateStr": "2026.12.24",
+    "timeStr": "00:32",
+    "weekday": "周四",
     "week": 52,
     "totals": {
-      "delta": 11951,
-      "stars": 646169
+      "delta": 11877,
+      "stars": 737145
     },
-    "aiCount": 14,
+    "aiCount": 13,
     "langDist": [
       {
         "lang": "Python",
-        "count": 9
+        "count": 7
+      },
+      {
+        "lang": "TypeScript",
+        "count": 2
+      },
+      {
+        "lang": "Rust",
+        "count": 2
       },
       {
         "lang": "C++",
@@ -23,15 +31,7 @@
         "count": 1
       },
       {
-        "lang": "TypeScript",
-        "count": 1
-      },
-      {
         "lang": "HTML",
-        "count": 1
-      },
-      {
-        "lang": "Rust",
         "count": 1
       },
       {
@@ -46,65 +46,43 @@
       "fullName": "NVIDIA/NOCA",
       "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "lang": "Python",
-      "stars": 7896,
-      "todayStars": 2494,
-      "zhDesc": "NVIDIA开源计算机代理，可在隔离目标机上执行桌面、浏览器和终端工作流的CLI工具",
-      "comment": "适合需要远程控制多台机器的开发者和运维人员",
+      "stars": 10586,
+      "todayStars": 2976,
+      "zhDesc": "NVIDIA开源计算机代理，支持桌面、浏览器和终端工作流的CLI工具",
+      "comment": "适合需要远程控制多台设备的自动化开发者",
       "tag": "AI/Agent",
-      "quickstart": "NVIDIA的计算机代理CLI，可远程控制桌面、浏览器和终端"
+      "quickstart": "NVIDIA计算机代理，可远程控制桌面、浏览器和终端"
     },
     {
       "fullName": "google/GNM",
       "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "lang": "Python",
-      "stars": 7971,
-      "todayStars": 2300,
-      "zhDesc": "谷歌开源参数化人体模型和感知生态系统，以GNM Head为起点",
-      "comment": "适合AI研究和机器人开发人员使用",
+      "stars": 8830,
+      "todayStars": 1059,
+      "zhDesc": "Google开源参数化人体模型和感知栈生态系统，以GNM Head为起点",
+      "comment": "适合AI研究和机器人开发的技术人员",
       "tag": "AI/Agent",
-      "quickstart": "谷歌人体模型和感知系统，支持参数化配置"
+      "quickstart": "Google人体模型生态系统，提供参数化感知能力"
     },
     {
       "fullName": "deepseek-ai/3FS",
       "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "lang": "C++",
-      "stars": 12008,
-      "todayStars": 568,
-      "zhDesc": "高性能分布式文件系统，专为解决AI训练和推理工作负载挑战而设计",
-      "comment": "适合大规模AI训练和数据处理团队",
+      "stars": 12447,
+      "todayStars": 494,
+      "zhDesc": "高性能分布式文件系统，专为AI训练和推理工作负载设计",
+      "comment": "适合大规模AI数据处理和存储的工程师",
       "tag": "数据与工具",
-      "quickstart": "高性能分布式文件系统，专为AI训练和推理优化"
-    },
-    {
-      "fullName": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "stars": 7309,
-      "todayStars": 457,
-      "zhDesc": "将网站逆向工程为类型化API客户端，支持多种AI编码工具",
-      "comment": "适合需要快速获取网站API接口的开发者",
-      "tag": "编码助手",
-      "quickstart": ""
+      "quickstart": "高性能分布式文件系统，优化AI训练和推理性能"
     },
     {
       "fullName": "google/skills",
       "desc": "Agent Skills for Google products and technologies",
       "lang": "Python",
-      "stars": 26604,
-      "todayStars": 109,
-      "zhDesc": "谷歌产品和技术的人工智能代理技能集合",
-      "comment": "适合使用谷歌AI工具的开发者",
-      "tag": "插件与Skills",
-      "quickstart": ""
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "lang": "Python",
-      "stars": 54120,
-      "todayStars": 826,
-      "zhDesc": "3800+可重用AI代理技能，支持多种AI编码工具，提供本地目录发现和计划预览",
-      "comment": "适合需要大量AI技能扩展的开发者",
+      "stars": 27053,
+      "todayStars": 430,
+      "zhDesc": "Google产品和技术的代理技能库",
+      "comment": "想扩展Google产品AI功能的开发者必备",
       "tag": "插件与Skills",
       "quickstart": ""
     },
@@ -112,10 +90,10 @@
       "fullName": "HKUDS/Vibe-Trading",
       "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "lang": "Python",
-      "stars": 42242,
-      "todayStars": 829,
-      "zhDesc": "个人交易代理，提供智能交易辅助功能",
-      "comment": "适合加密货币和股票交易者",
+      "stars": 42965,
+      "todayStars": 744,
+      "zhDesc": "个人交易代理，提供智能交易决策支持",
+      "comment": "适合量化交易者和金融科技爱好者",
       "tag": "AI/Agent",
       "quickstart": ""
     },
@@ -123,10 +101,10 @@
       "fullName": "NVIDIA/garak",
       "desc": "the LLM vulnerability scanner",
       "lang": "Python",
-      "stars": 12366,
-      "todayStars": 1024,
+      "stars": 12827,
+      "todayStars": 508,
       "zhDesc": "大语言模型漏洞扫描工具，检测AI模型安全风险",
-      "comment": "适合AI安全研究人员和开发者",
+      "comment": "AI安全研究员和模型开发者的必备工具",
       "tag": "数据与工具",
       "quickstart": ""
     },
@@ -134,21 +112,21 @@
       "fullName": "google-research/harness2",
       "desc": "",
       "lang": "Python",
-      "stars": 32126,
-      "todayStars": 516,
-      "zhDesc": "谷歌研究团队开发的实验性AI框架",
-      "comment": "适合AI研究人员和实验性项目",
-      "tag": "AI/Agent",
+      "stars": 32901,
+      "todayStars": 839,
+      "zhDesc": "Google研究团队的实验性工具框架",
+      "comment": "适合前沿AI研究的技术探索者",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
       "fullName": "alibaba/open-code-review",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "lang": "Go",
-      "stars": 59880,
-      "todayStars": 55,
-      "zhDesc": "阿里巴巴开源的混合架构代码审查工具，结合确定性流程和LLM代理，提供精确行级评论",
-      "comment": "适合大型团队和企业级代码审查",
+      "stars": 60262,
+      "todayStars": 419,
+      "zhDesc": "阿里巴巴级安全高效的混合架构代码审查工具",
+      "comment": "企业级代码质量保障团队的理想选择",
       "tag": "DevOps工具",
       "quickstart": ""
     },
@@ -156,10 +134,10 @@
       "fullName": "openhackai/OpenHack",
       "desc": "The #1 Open Source Pentest Harness",
       "lang": "TypeScript",
-      "stars": 4729,
-      "todayStars": 1088,
-      "zhDesc": "顶级开源渗透测试工具集，提供全面的安全测试能力",
-      "comment": "适合网络安全专家和渗透测试人员",
+      "stars": 5559,
+      "todayStars": 821,
+      "zhDesc": "顶级开源渗透测试工具集，提供全面安全测试能力",
+      "comment": "网络安全专家和渗透测试工程师必备",
       "tag": "数据与工具",
       "quickstart": ""
     },
@@ -167,21 +145,21 @@
       "fullName": "MengTo/Skills",
       "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "lang": "HTML",
-      "stars": 12989,
-      "todayStars": 918,
-      "zhDesc": "设计师和建筑师的AI代理技能，支持多种AI编码工具",
-      "comment": "适合使用AI工具进行UI/UX设计的开发者",
-      "tag": "前端开发",
+      "stars": 13533,
+      "todayStars": 571,
+      "zhDesc": "为设计师和开发者提供的AI编码代理技能库",
+      "comment": "UI/UX设计师和AI应用开发者的实用工具",
+      "tag": "插件与Skills",
       "quickstart": ""
     },
     {
       "fullName": "1jehuang/jcode",
       "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "lang": "Rust",
-      "stars": 23665,
-      "todayStars": 336,
-      "zhDesc": "使用Rust编写的高性能编码代理工具，专为多代理开发工作流设计",
-      "comment": "适合需要高性能多代理开发环境的团队",
+      "stars": 23896,
+      "todayStars": 269,
+      "zhDesc": "Rust编写的高性能编码代理框架，支持多代理开发工作流",
+      "comment": "追求极致性能的多代理系统开发者",
       "tag": "编码助手",
       "quickstart": ""
     },
@@ -189,10 +167,10 @@
       "fullName": "twbs/bootstrap",
       "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "lang": "JavaScript",
-      "stars": 175302,
-      "todayStars": 16,
-      "zhDesc": "最受欢迎的响应式移动优先网页开发框架",
-      "comment": "适合快速构建响应式网站的前端开发者",
+      "stars": 175574,
+      "todayStars": 310,
+      "zhDesc": "最流行的响应式移动优先前端开发框架",
+      "comment": "Web开发者的必备UI工具库",
       "tag": "前端开发",
       "quickstart": ""
     },
@@ -200,11 +178,33 @@
       "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
-      "stars": 166962,
-      "todayStars": 415,
-      "zhDesc": "跨平台专业UI/UX设计AI技能，提供设计智能支持",
-      "comment": "适合需要专业UI/UX设计辅助的开发者",
-      "tag": "前端开发",
+      "stars": 168186,
+      "todayStars": 1255,
+      "zhDesc": "跨平台专业UI/UX设计的AI智能技能",
+      "comment": "UI/UX设计师和产品经理的效率助手",
+      "tag": "插件与Skills",
+      "quickstart": ""
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "stars": 13665,
+      "todayStars": 648,
+      "zhDesc": "开源本地优先AI会议笔记，无机器人，本地SQLite存储",
+      "comment": "注重隐私的会议记录者和团队协作",
+      "tag": "数据与工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "stars": 128861,
+      "todayStars": 534,
+      "zhDesc": "AI代理工具包，提供统一LLM API、代理循环和TUI界面",
+      "comment": "AI代理开发者的全栈解决方案",
+      "tag": "智能体框架",
       "quickstart": ""
     }
   ]
