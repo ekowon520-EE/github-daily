@@ -1,33 +1,37 @@
 {
   "meta": {
-    "dateStr": "2026.12.25",
-    "timeStr": "00:27",
-    "weekday": "周五",
+    "dateStr": "2026.12.26",
+    "timeStr": "00:30",
+    "weekday": "周六",
     "week": 52,
     "totals": {
-      "delta": 11413,
-      "stars": 1320510
+      "delta": 10728,
+      "stars": 624926
     },
-    "aiCount": 15,
+    "aiCount": 11,
     "langDist": [
       {
         "lang": "Python",
-        "count": 7
+        "count": 6
       },
       {
         "lang": "TypeScript",
-        "count": 4
+        "count": 3
+      },
+      {
+        "lang": "Go",
+        "count": 2
+      },
+      {
+        "lang": "Dart",
+        "count": 1
       },
       {
         "lang": "JavaScript",
         "count": 1
       },
       {
-        "lang": "MDX",
-        "count": 1
-      },
-      {
-        "lang": "Go",
+        "lang": "C",
         "count": 1
       },
       {
@@ -39,145 +43,145 @@
   },
   "repos": [
     {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "lang": "Python",
-      "stars": 169512,
-      "todayStars": 1267,
-      "zhDesc": "AI设计智能工具，助力跨平台专业UI/UX开发",
-      "comment": "适合UI/UX设计师和前端开发者",
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "lang": "Dart",
+      "stars": 77117,
+      "todayStars": 2386,
+      "zhDesc": "将多个AI Agent集成到手机，可本地运行或远程控制电脑",
+      "comment": "适合需要移动端AI Agent功能的开发者",
       "tag": "AI/Agent",
-      "quickstart": "AI设计助手，一键生成多平台专业UI/UX"
+      "quickstart": "口袋AI Agent工具，手机运行可远程控制电脑"
     },
     {
       "fullName": "google-gemini/demolab",
       "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "lang": "JavaScript",
-      "stars": 9156,
-      "todayStars": 550,
-      "zhDesc": "构建和复现Gemini模型演示的技能、提示和脚本集合",
+      "stars": 9958,
+      "todayStars": 882,
+      "zhDesc": "构建和复现Gemini模型演示的技能、提示词和脚本集合",
       "comment": "适合AI模型演示开发者和研究人员",
       "tag": "AI/Agent",
-      "quickstart": "Gemini模型演示工具包，快速构建AI演示"
+      "quickstart": "Google Gemini模型演示构建工具包"
     },
     {
-      "fullName": "google/skills",
-      "desc": "Agent Skills for Google products and technologies",
+      "fullName": "alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "stars": 61154,
+      "todayStars": 455,
+      "zhDesc": "阿里大规模使用的混合架构代码审查工具，结合确定流水线和LLM代理",
+      "comment": "适合企业级代码审查和质量控制",
+      "tag": "DevOps工具",
+      "quickstart": "阿里级代码审查工具，LLM+确定流水线精准点评"
+    },
+    {
+      "fullName": "mlflow/mlflow",
+      "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "lang": "Python",
-      "stars": 27299,
-      "todayStars": 265,
-      "zhDesc": "Google产品和技术的人工智能代理技能集",
-      "comment": "适合Google生态开发者和AI应用开发者",
+      "stars": 30198,
+      "todayStars": 95,
+      "zhDesc": "开源AI工程平台，支持智能体、LLM和ML模型的调试、评估与监控",
+      "comment": "适合AI团队进行全生命周期管理",
       "tag": "AI/Agent",
-      "quickstart": "Google产品AI技能库，扩展AI能力边界"
+      "quickstart": ""
     },
     {
-      "fullName": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
-      "stars": 11955,
-      "todayStars": 1654,
-      "zhDesc": "NVIDIA开放计算机代理，支持桌面、浏览器和终端工作流",
-      "comment": "适合自动化任务和远程系统管理",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "earendil-works/pi",
-      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "lang": "TypeScript",
-      "stars": 129264,
-      "todayStars": 424,
-      "zhDesc": "AI代理工具包：统一LLM API、代理循环、TUI和编码代理CLI",
-      "comment": "适合AI代理开发者和LLM应用构建者",
-      "tag": "智能体框架",
-      "quickstart": ""
-    },
-    {
-      "fullName": "stablyai/orca",
-      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "lang": "TypeScript",
-      "stars": 210240,
-      "todayStars": 3015,
-      "zhDesc": "运行多个AI代理的舰队，支持桌面、移动和远程运行时",
-      "comment": "适合需要管理多个AI代理的开发者",
-      "tag": "智能体框架",
+      "stars": 171368,
+      "todayStars": 1963,
+      "zhDesc": "跨平台UI/UX设计的AI技能，提供专业设计智能支持",
+      "comment": "适合需要AI辅助UI/UX设计的开发者",
+      "tag": "插件与Skills",
       "quickstart": ""
     },
     {
       "fullName": "kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
-      "stars": 9576,
-      "todayStars": 851,
-      "zhDesc": "将网站逆向工程为类型化API客户端，支持多种AI工具",
-      "comment": "适合API开发者和逆向工程师",
+      "stars": 11077,
+      "todayStars": 1522,
+      "zhDesc": "将网站逆向工程为类型化API客户端，支持多种AI编码工具",
+      "comment": "适合需要快速生成API接口的开发者",
       "tag": "编码助手",
       "quickstart": ""
     },
     {
-      "fullName": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "lang": "MDX",
-      "stars": 180889,
-      "todayStars": 146,
-      "zhDesc": "ChatGPT提示词社区分享平台，可自托管保护隐私",
-      "comment": "适合AI提示词工程师和Prompt工程师",
-      "tag": "插件与Skills",
+      "fullName": "Gamer92000/echo-dot-assist",
+      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "lang": "C",
+      "stars": 3614,
+      "todayStars": 293,
+      "zhDesc": "将亚马逊Echo设备转为本地Home Assistant语音卫星，保留唤醒词功能",
+      "comment": "适合智能家居爱好者改造Echo设备",
+      "tag": "硬件与机器人",
       "quickstart": ""
     },
     {
-      "fullName": "hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "lang": "Python",
-      "stars": 101698,
-      "todayStars": 447,
-      "zhDesc": "实时人脸替换和一键视频深度伪造，仅需单张图片",
-      "comment": "适合创意视频制作和特效开发者",
-      "tag": "AI/Agent",
+      "fullName": "ccch1mneyyy/dsh-TUI",
+      "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "lang": "TypeScript",
+      "stars": 9581,
+      "todayStars": 55,
+      "zhDesc": "DSH官方推荐的TUI插件，高性能低占用，支持流畅鼠标交互",
+      "comment": "适合终端爱好者美化命令行界面",
+      "tag": "数据与工具",
       "quickstart": ""
     },
     {
-      "fullName": "alibaba/open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "fullName": "pydantic/monty",
+      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "lang": "Rust",
+      "stars": 10108,
+      "todayStars": 281,
+      "zhDesc": "用Rust编写的安全Python沙箱，专为AI生成代码设计",
+      "comment": "适合需要安全执行AI代码的开发者",
+      "tag": "编码助手",
+      "quickstart": ""
+    },
+    {
+      "fullName": "armanlife/arman-vpn-client",
+      "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "lang": "Go",
-      "stars": 60706,
-      "todayStars": 440,
-      "zhDesc": "阿里大规模使用的混合架构代码审查工具，结合确定流水线和LLM代理",
-      "comment": "适合代码审查团队和DevOps工程师",
+      "stars": 2305,
+      "todayStars": 396,
+      "zhDesc": "非官方Firefox VPN客户端，支持多平台和Mozilla账户",
+      "comment": "适合需要Firefox VPN功能的用户",
       "tag": "DevOps工具",
+      "quickstart": ""
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "lang": "TypeScript",
+      "stars": 25684,
+      "todayStars": 301,
+      "zhDesc": "生成式UI开放标准，规范AI界面设计方法",
+      "comment": "适合UI设计师和前端开发者探索AI界面",
+      "tag": "前端开发",
       "quickstart": ""
     },
     {
       "fullName": "BerriAI/litellm",
       "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "lang": "Python",
-      "stars": 65719,
-      "todayStars": 80,
-      "zhDesc": "轻量级AI网关，Rust核心支持100+种LLM API调用",
-      "comment": "适合AI应用开发者和LLM集成工程师",
-      "tag": "数据与工具",
+      "stars": 65975,
+      "todayStars": 267,
+      "zhDesc": "轻量级AI网关，Rust核心支持Python SDK，统一调用百种LLM API",
+      "comment": "适合需要统一管理多种LLM接口的开发者",
+      "tag": "AI/Agent",
       "quickstart": ""
     },
     {
-      "fullName": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "stars": 14002,
-      "todayStars": 378,
-      "zhDesc": "开源本地优先AI笔记本，专为私密会议设计，无机器人",
-      "comment": "适合需要隐私保护的会议记录者",
-      "tag": "数据与工具",
-      "quickstart": ""
-    },
-    {
-      "fullName": "anthropics/skills",
-      "desc": "Public repository for Agent Skills",
+      "fullName": "0x0funky/agent-sprite-forge",
+      "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "stars": 211660,
-      "todayStars": 417,
-      "zhDesc": "Anthropic代理技能公共仓库",
-      "comment": "适合Anthropic AI开发者",
+      "stars": 7284,
+      "todayStars": 127,
+      "zhDesc": "将请求转化为2D游戏艺术的智能体技能，支持角色、动作和地图生成",
+      "comment": "适合游戏开发者快速原型设计",
       "tag": "AI/Agent",
       "quickstart": ""
     },
@@ -185,22 +189,22 @@
       "fullName": "pingdotgg/t3code",
       "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
       "lang": "TypeScript",
-      "stars": 110593,
-      "todayStars": 1050,
-      "zhDesc": "从任何电脑或手机控制Claude Code、Codex等工具的最佳方式",
-      "comment": "适合AI编码工具用户",
+      "stars": 111859,
+      "todayStars": 1283,
+      "zhDesc": "从任何电脑或手机控制Claude Code和Codex的最佳工具",
+      "comment": "适合多设备使用AI编码助手的开发者",
       "tag": "编码助手",
       "quickstart": ""
     },
     {
-      "fullName": "anthropics/sandbox-runtime",
-      "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "lang": "TypeScript",
-      "stars": 8241,
-      "todayStars": 429,
-      "zhDesc": "轻量级沙盒工具，在OS级别强制执行文件系统和网络限制",
-      "comment": "适合安全研究和系统管理员",
-      "tag": "DevOps工具",
+      "fullName": "google/skills",
+      "desc": "Agent Skills for Google products and technologies",
+      "lang": "Python",
+      "stars": 27644,
+      "todayStars": 422,
+      "zhDesc": "Google产品和技术的智能体技能集合",
+      "comment": "适合Google生态开发者和用户",
+      "tag": "AI/Agent",
       "quickstart": ""
     }
   ]
